@@ -34,7 +34,7 @@ All page photos are converted to black and white and stored in `public/images/`.
 |---|---|---|
 | Home banner | Fog through a mountain forest | Dejan Zakic |
 | About | Layered mountain ridges in mist | Joshua Earle |
-| People | Sunlit granite cliff against a dark sky | Denis Lešák |
+| People | Long sandstone wall under a bright sky (Dec. 4, 2026; replaced the granite cliff by Denis Lešák) | Craig Tidball |
 | Careers | Mountain peak above a sea of clouds | Ales Krivec |
 | Practices | Red rock cliffs and foggy peaks | Dan Hadar |
 | Contact (and home “Contact us” band) | Wasatch Range over Salt Lake | Nic Y-C |
@@ -51,5 +51,6 @@ All page photos are converted to black and white and stored in `public/images/`.
 | Utah Local Counsel | Two stone-clad towers with tall dark windows | Supplied by Trevor (photographer not recorded) |
 
 Spares in `photos/` if we want to swap: dark snow peaks (Sylwia Bartyzel, the first home banner), bare winter branches (Markus Spiske), redwoods from below (Curated Lifestyle), snow peak (Guillaume Issaly), relief-map and topography abstracts (Planet Volumes, Nick Amo), river delta aerial (Zongnan Bao), and an x-ray pen with blueprints (Alex Shuper).
+Lighter photos (Dec. 4, 2026): the Home, About, Careers, Contact, News, and Practices banners were lightened (shadows lifted) so the site feels less dark; the white text and dark shading over them are unchanged.
 To swap a photo, ask Claude, or replace the file in `public/images/` with a black-and-white JPG of the same name.
 - Sara Blamires (added Nov. 11, 2026): bio copied word for word from mc2b.com. Her photo is a temporary one from her LinkedIn profile (mc2b.com has only a stock gavel image). Replace `public/people/sara-blamires.jpg` with her firm headshot before launch.
