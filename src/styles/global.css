@@ -12,7 +12,7 @@
   --line: #d9d9d6;
   --line-dark: rgba(255,255,255,.18);
   --paper: #ffffff;
-  --paper-2: #f3f3f1;
+  --paper-2: #f7f2ee;     /* warm sandstone-tinted off-white */
   --white: #ffffff;
   --accent: #0d0d0d;       /* accents are black on light backgrounds */
   --accent-light: #ffffff; /* and white on dark backgrounds */
@@ -63,6 +63,8 @@ p { margin: 0 0 1.1em; text-wrap: pretty; }
 .narrow { max-width: 800px; }
 .section { padding: clamp(64px, 9vw, 120px) 0; }
 .section--tint { background: var(--paper-2); }
+/* Clay text is 4.8:1 on white but only 4.3:1 on the warm tint, so small clay text uses the darker clay there. */
+.section--tint .eyebrow, .tinted .eyebrow { color: var(--clay-dark); }
 .section--ink { background: var(--ink); color: #d6d6d6; }
 .section--ink h2, .section--ink h3 { color: var(--white); }
 
@@ -143,6 +145,8 @@ p { margin: 0 0 1.1em; text-wrap: pretty; }
 .prose h3 { margin-top: 1.8em; }
 .prose ul { padding-left: 1.2em; }
 .prose li { margin-bottom: .35em; }
+.prose li::marker { color: var(--clay); }
+.prose blockquote { border-left: 2px solid var(--clay); margin: 1.6em 0; padding: .2em 0 .2em 1.2em; color: var(--ink); }
 
 .draft-note {
   border-left: 3px solid var(--ink);
