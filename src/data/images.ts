@@ -7,7 +7,7 @@ export type PageImage = { src: string; alt: string; position?: string; fit?: 'co
 export const pageImages: Record<string, PageImage> = {
   home: { src: '/images/home.jpg', alt: 'Fog drifting through a forest below mountain peaks', position: 'center 20%' },
   about: { src: '/images/about.jpg', alt: 'Layered mountain ridges fading into mist', position: 'center 40%' },
-  people: { src: '/images/people.jpg', alt: 'A granite cliff face lit by the sun against a dark sky', position: 'center 30%' },
+  people: { src: '/images/people.jpg', alt: 'A long sandstone wall rising from the desert under a bright sky', position: 'center 55%' },
   careers: { src: '/images/careers.jpg', alt: 'A single mountain peak rising above a sea of clouds', position: 'center 40%' },
   contact: { src: '/images/contact.jpg', alt: 'The Wasatch Range above the Salt Lake Valley', position: 'center 40%' },
   practices: { src: '/images/practices-banner.jpg', alt: 'Red rock cliffs and fog-wrapped peaks above a valley of brush' },
