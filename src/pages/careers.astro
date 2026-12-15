@@ -21,29 +21,22 @@ const outside = (await getPeople()).flatMap((p) => (p.data.outsidePhotos ?? []).
         <p class="eyebrow">Why MCBB</p>
         <h2>Real cases, early.</h2>
         <p class="why-lede">New lawyers get early responsibility on significant matters, with close mentoring from senior lawyers who have tried many cases. We want people who are interested in litigation, self-directed, ambitious, and committed to making a difference, with strong analytical and writing skills and the judgment to lead.</p>
+        <p class="why-cta"><a class="btn" href={`mailto:${site.email}?subject=Employment%20inquiry`}>Send your materials</a></p>
       </div>
-      <div class="benefits reveal">
-        <p class="eyebrow">Compensation and benefits</p>
-        <p>Competitive market compensation, including profit sharing and discretionary bonuses, 401(k) matching, and health, dental, vision, and life insurance.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--tint hire">
-    <div class="wrap">
-      <div class="hire-grid reveal-stagger">
-        <div class="hire-card">
-          <span class="num">01</span>
+      <div class="ruled reveal">
+        <div>
+          <h3>Compensation and benefits</h3>
+          <p>Competitive market compensation, including profit sharing and discretionary bonuses, 401(k) matching, and health, dental, vision, and life insurance.</p>
+        </div>
+        <div>
           <h3>Law students</h3>
           <p>We hire 2L summer associates, primarily from top law schools including the University of Utah and Brigham Young University. We look for strong academic records, law journal experience, and an interest in public service.</p>
         </div>
-        <div class="hire-card">
-          <span class="num">02</span>
+        <div>
           <h3>Lateral lawyers</h3>
           <p>We consider experienced lawyers with complex-litigation backgrounds. Judicial clerkship experience is a plus.</p>
         </div>
       </div>
-      <div class="hire-cta"><a class="btn" href={`mailto:${site.email}?subject=Employment%20inquiry`}>Send your materials</a></div>
     </div>
   </section>
 
@@ -68,21 +61,16 @@ const outside = (await getPeople()).flatMap((p) => (p.data.outsidePhotos ?? []).
   .eeo { padding: clamp(40px, 5vw, 64px) 0; }
   .eeo h2 { margin-top: 0; }
   .why { padding-bottom: clamp(48px, 6vw, 72px); }
-  .why-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); align-items: end; }
+  .why-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); align-items: start; }
   .why h2 { font-size: clamp(2rem, 4vw, 3.2rem); margin-bottom: .5em; }
   .why-lede { font-size: 1.12rem; line-height: 1.7; color: var(--ink-2); margin: 0; }
-  .benefits { background: var(--ink); color: #d6d6d6; padding: clamp(28px, 3.5vw, 44px); }
-  .benefits .eyebrow { color: #fff; }
-  .benefits .eyebrow::before { background: var(--clay); }
-  .benefits p:last-child { margin: 0; line-height: 1.7; }
-  .hire { padding: clamp(48px, 6vw, 72px) 0; }
-  .hire-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; }
-  .hire-card { background: var(--paper); border: 1px solid var(--line); border-top: 3px solid var(--ink); padding: clamp(24px, 3vw, 36px); }
-  .hire-card .num { font-family: var(--display); font-size: 2.4rem; line-height: 1; color: var(--line); display: block; margin-bottom: 14px; }
-  .hire-card h3 { margin-top: 0; }
-  .hire-card p { margin: 0; color: var(--ink-2); }
-  .hire-cta { margin-top: 28px; }
-  .life { padding-top: clamp(48px, 6vw, 72px); }
+  .why-cta { margin: 28px 0 0; }
+  .ruled { margin-top: clamp(0px, 4vw, 64px); }
+  .ruled > div { border-top: 1px solid var(--line); padding: 18px 0; }
+  .ruled > div:last-child { border-bottom: 1px solid var(--line); }
+  .ruled h3 { font-family: var(--sans); font-size: .78rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--clay-dark); margin: 0 0 .5em; }
+  .ruled p { margin: 0; font-size: .97rem; }
+  .life { padding-top: 0; }
   @media (max-width: 860px) { .why-grid { grid-template-columns: 1fr; } }
   .gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 220px; gap: 12px; margin-top: 24px; }
   .gallery figure { margin: 0; position: relative; overflow: hidden; }
