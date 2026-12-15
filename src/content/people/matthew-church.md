@@ -61,15 +61,15 @@ One of Matt’s primary practice areas is [constitutional and municipal litigati
 
 Matt has experience representing clients in appellate proceedings in both state and federal courts. He has successfully briefed and argued numerous appeals on a wide range of issues, including commercial disputes, insurance coverage, and constitutional and municipal litigation.
 
-- *Gordon v. Nostrom*, 2024 UT 18, 552 P.3d 200 (Utah 2024)
-- *Doutre v. Box Elder County*, 2024 UT App 58, 548 P.3d 914 (Utah App. 2024)
-- *Bywater v. Brigham City*, 2024 UT App 53, 548 P.3d 531 (Utah App. 2024)
-- *Brown v. City of Fruit Heights*, 2023 UT App 39, 529 P.3d 361 (Utah App. 2023)
-- *Zilleruelo v. Commodity Transporters, Inc.*, 2022 UT 1, 506 P.3d 509 (Utah 2022)
-- *Sheppard v. Geneva Rock*, 2021 UT 31, 493 P.3d 632 (Utah 2021)
-- *Zemlicka v. West Jordan City*, 2019 UT App 22, 438 P.3d 1036, cert. denied, 455 P.3d 1052 (Utah App. 2019)
-- *Luna v. Luna*, 2019 UT App 57, 442 P.3d 1155, rev’d, *Luna v. Luna*, 2020 UT 63, 473 P.3d 966
-- *Galindo v. City of Flagstaff*, 2019 UT 67, 452 P.3d 1185 (Utah 2019)
+- [*Gordon v. Nostrom*](https://legacy.utcourts.gov/opinions/supopin/Gordon%20v.%20Nostrom20240627.pdf), 2024 UT 18, 552 P.3d 200 (Utah 2024)
+- [*Doutre v. Box Elder County*](https://legacy.utcourts.gov/opinions/appopin/Doutre%20v.%20Box%20Elder%20County20240418_20220139_58.pdf), 2024 UT App 58, 548 P.3d 914 (Utah App. 2024)
+- [*Bywater v. Brigham City*](https://legacy.utcourts.gov/opinions/appopin/Brigham%20City%20v.%20Bywater20240411_20220586_53.pdf), 2024 UT App 53, 548 P.3d 531 (Utah App. 2024)
+- [*Brown v. City of Fruit Heights*](https://legacy.utcourts.gov/opinions/appopin/Brown%20v.%20City%20of%20Fruit%20Heights20230413_20210100_39.pdf), 2023 UT App 39, 529 P.3d 361 (Utah App. 2023)
+- [*Zilleruelo v. Commodity Transporters, Inc.*](https://legacy.utcourts.gov/opinions/supopin/Zilleruelo%20v.%20Commodity%20Transporters20220120.pdf), 2022 UT 1, 506 P.3d 509 (Utah 2022)
+- [*Sheppard v. Geneva Rock*](https://legacy.utcourts.gov/opinions/supopin/Sheppard%20v.%20Geneva%20Rock20210715.pdf), 2021 UT 31, 493 P.3d 632 (Utah 2021)
+- [*Zemlicka v. West Jordan City*](https://legacy.utcourts.gov/opinions/appopin/Zemlicka%20v.%20West%20Jordan%20City20190207_20170136_22.pdf), 2019 UT App 22, 438 P.3d 1036, cert. denied, 455 P.3d 1052 (Utah App. 2019)
+- [*Luna v. Luna*](https://legacy.utcourts.gov/opinions/appopin/Luna%20v.%20Luna20190411_20170994_57.pdf), 2019 UT App 57, 442 P.3d 1155, rev’d, [*Luna v. Luna*](https://storage.courtlistener.com/pdf/2020/08/20/luna_v._luna.pdf), 2020 UT 63, 473 P.3d 966
+- [*Galindo v. City of Flagstaff*](https://storage.courtlistener.com/pdf/2019/11/01/galindo_v._flagstaff.pdf), 2019 UT 67, 452 P.3d 1185 (Utah 2019)
 
 ## Seminars, Presentations, and Corporate Trainings
 
