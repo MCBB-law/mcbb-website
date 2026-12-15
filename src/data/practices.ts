@@ -18,6 +18,7 @@ export type Practice = {
   listIntro?: string[];
   sections: Section[];
   outro?: string[];
+  layout?: 'single';
   draft?: string; // shown only in preview mode
 };
 
@@ -185,9 +186,19 @@ export const practices: Practice[] = [
     contact: 'To speak with a lawyer in this practice, contact Trevor Lee at tlee@mc2b.com or Brett Gilmore at bgilmore@mc2b.com, or call 801.363.5678.',
     match: /bankruptcy/i,
     intro: [
-      'MCBB represents debtors, creditors, trustees, and other parties in interest in bankruptcy proceedings in the United States Bankruptcy Court for the District of Utah, the United States District Court for the District of Utah, and the Tenth Circuit.',
+      'MCBB litigates in bankruptcy court. We represent trustees, creditors, debtors, and other parties in interest in contested matters, adversary proceedings, and appeals in the United States Bankruptcy Court for the District of Utah, the United States District Court for the District of Utah, the Tenth Circuit Bankruptcy Appellate Panel, and the Tenth Circuit.',
+      'Bankruptcy disputes move fast and turn on the record. Our bankruptcy lawyers are trial lawyers, and we prepare contested matters and adversary proceedings the way we prepare any case: for an evidentiary hearing or trial.',
     ],
     sections: [
+      {
+        heading: 'Who we represent',
+        terms: [
+          { term: 'Trustees', text: 'Chapter 7 and Chapter 11 trustees investigating and pursuing estate claims, including avoidance actions and claims against insiders and transferees.' },
+          { term: 'Creditors', text: 'Lenders, landlords, contractors, and other creditors in claims disputes, stay relief, plan objections, and dischargeability actions.' },
+          { term: 'Debtors and owners', text: 'Businesses and their owners in contested matters and adversary proceedings, and in the state-court disputes that often come before or after a filing.' },
+          { term: 'Defendants', text: 'Parties sued for preferences, fraudulent transfers, or other estate claims.' },
+        ],
+      },
       {
         heading: 'Areas of focus',
         list: [
@@ -197,11 +208,24 @@ export const practices: Practice[] = [
           'Claims objections and priority disputes',
           'Relief from stay',
           'Dischargeability litigation',
+          'Construction and lien disputes in bankruptcy',
           'Bankruptcy appeals',
         ],
       },
+      {
+        heading: 'Where bankruptcy meets our other practices',
+        body: [
+          'Many bankruptcy disputes are business, construction, or real estate disputes at heart. Our bankruptcy lawyers work alongside the firm’s commercial, construction, and appellate lawyers, so a client can keep the same team in state court, in bankruptcy court, and on appeal.',
+        ],
+      },
+      {
+        heading: 'Appeals',
+        body: [
+          'We handle appeals from the bankruptcy court to the District of Utah, the Tenth Circuit Bankruptcy Appellate Panel, and the Tenth Circuit, and we often step in as appellate counsel for lawyers who tried the case below.',
+        ],
+      },
     ],
-    draft: 'New page, not on the current site. Trevor Lee, Brett Gilmore, and Austin Sabin list Bankruptcy in their bios. The “Areas of focus” list is a starting draft: keep only what the firm actually handles.',
+    layout: 'single',
   },
   {
     slug: 'appellate',
