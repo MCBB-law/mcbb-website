@@ -25,6 +25,7 @@ Astro (static site). No database; all content is in files.
 |---|---|
 | A lawyer's bio | `src/content/people/<slug>.md` (one Markdown file per lawyer; front matter holds name, title, phone, email, photo, practice areas) |
 | Headshots | `public/people/<slug>.jpg` |
+| Selected cases on a bio (with opinion and brief PDFs) | `cases` in the bio's front matter; PDFs go in `public/cases/` |
 | Practice pages (all 8) | `src/data/practices.ts` |
 | Which lawyers appear on a practice page | the `match` pattern for that practice in `src/data/practices.ts`, compared with each bio's `practiceAreas` |
 | News items | `src/pages/news.astro` (newest first) |
