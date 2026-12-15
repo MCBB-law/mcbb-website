@@ -1,6 +1,5 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { toneStyle } from '../../data/photo-tone';
 import PersonCard from '../../components/PersonCard.astro';
 import { practices, type Practice } from '../../data/practices';
 import { getPeople, practiceSlugsFor, initials, leadWithEquityPartner } from '../../data/people';
@@ -42,7 +41,7 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
             <a class="faces" href="#team">
               <span class="stack" aria-hidden="true">
                 {team.slice(0, 8).map((m) => m.data.photo
-                  ? <img src={m.data.photo} style={toneStyle(m.data.photo)} alt="" width="48" height="60" loading="lazy" />
+                  ? <img src={m.data.photo} alt="" width="48" height="60" loading="lazy" />
                   : <span class="ini">{initials(m.data.name)}</span>)}
               </span>
               <span class="faces-label">{team.length} {team.length === 1 ? 'lawyer' : 'lawyers'} in this practice</span>
@@ -68,7 +67,7 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
             <ul class="who">
               {contacts.map((c) => (
                 <li>
-                  <span class="av">{c.photo ? <img src={c.photo} style={toneStyle(c.photo)} alt="" loading="lazy" /> : initials(c.name)}</span>
+                  <span class="av">{c.photo ? <img src={c.photo} alt="" loading="lazy" /> : initials(c.name)}</span>
                   <span class="wn">
                     {c.href ? <a class="nm" href={c.href}>{c.name}</a> : <span class="nm">{c.name}</span>}
                     <a class="em" href={`mailto:${c.email}`}>{c.email}</a>
@@ -150,7 +149,7 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
   .ph-lede { font-size: 1.15rem; line-height: 1.6; color: var(--ink-2); margin: 0 0 28px; }
   .faces { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; text-decoration: none; color: var(--ink); }
   .stack { display: flex; }
-  .stack img, .stack .ini { width: 44px; height: 55px; object-fit: cover; object-position: center 20%; filter: grayscale(1) brightness(var(--pb, 1.08)) contrast(var(--pc, .9)); border: 2px solid var(--paper); margin-left: -10px; background: #333; transition: filter .3s, transform .3s var(--ease); }
+  .stack img, .stack .ini { width: 44px; height: 55px; object-fit: cover; object-position: center 20%; filter: grayscale(1); border: 2px solid var(--paper); margin-left: -10px; background: #333; transition: filter .3s, transform .3s var(--ease); }
   .stack > :first-child { margin-left: 0; }
   .stack .ini { display: grid; place-items: center; font-family: var(--display); font-size: .8rem; letter-spacing: .08em; }
   .faces:hover .stack img { filter: grayscale(0); }
@@ -188,7 +187,7 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
   .who li { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); }
   .who li:last-child { border-bottom: 1px solid var(--line); }
   .who .av { width: 44px; height: 55px; flex: none; overflow: hidden; background: #e4e4e1; display: grid; place-items: center; font-family: var(--display); font-size: .8rem; color: var(--ink-2); }
-  .who .av img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; filter: grayscale(1) brightness(var(--pb, 1.08)) contrast(var(--pc, .9)); }
+  .who .av img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; filter: grayscale(1); }
   .who .wn { display: flex; flex-direction: column; min-width: 0; }
   .who .nm { color: var(--ink); font-weight: 500; text-decoration: none; }
   .who a.nm:hover { color: var(--clay-dark); }
