@@ -60,7 +60,7 @@ const proBono = [
       <h2>Service is part of the job</h2>
       <p class="lede">We treat pro bono work as a professional responsibility, and time spent on it counts toward partnership evaluation just like billable work.</p>
       <div class="pb">
-        {proBono.map((p, i) => <div class="pb-card"><span class="num">{String(i + 1).padStart(2, '0')}</span><h3>{p.title}</h3><p>{p.body}</p></div>)}
+        {proBono.map((p) => <div class="pb-item"><h3>{p.title}</h3><p>{p.body}</p></div>)}
       </div>
     </div>
   </section>
@@ -78,10 +78,10 @@ const proBono = [
   .history .eyebrow::before { background: var(--clay); }
   .history p:last-child { margin-bottom: 0; }
   .probono { padding: clamp(48px, 6vw, 80px) 0; }
-  .pb { margin-top: 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; }
-  .pb-card { background: var(--paper); border: 1px solid var(--line); border-top: 3px solid var(--ink); padding: 26px 26px 28px; }
-  .pb-card .num { font-family: var(--display); font-size: 2rem; line-height: 1; color: var(--line); display: block; margin-bottom: 12px; }
-  .pb-card h3 { margin-top: 0; font-size: 1.1rem; }
-  .pb-card p { margin: 0; color: var(--muted); }
+  .pb { margin-top: 2rem; columns: 2; column-gap: 56px; column-rule: 1px solid var(--line); }
+  .pb-item { break-inside: avoid; padding: 0 0 22px; }
+  .pb-item h3 { margin: 0 0 .3em; font-size: 1.1rem; }
+  .pb-item p { margin: 0; font-size: .95rem; color: var(--ink-2); }
+  @media (max-width: 760px) { .pb { columns: 1; } }
   @media (max-width: 860px) { .practice-grid { grid-template-columns: 1fr; } }
 </style>
