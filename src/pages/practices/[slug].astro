@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { toneStyle } from '../../data/photo-tone';
 import PersonCard from '../../components/PersonCard.astro';
 import { practices, type Practice } from '../../data/practices';
 import { getPeople, practiceSlugsFor, initials } from '../../data/people';
@@ -32,7 +33,7 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
             <a class="faces" href="#team">
               <span class="stack" aria-hidden="true">
                 {team.slice(0, 8).map((m) => m.data.photo
-                  ? <img src={m.data.photo} alt="" width="48" height="60" loading="lazy" />
+                  ? <img src={m.data.photo} style={toneStyle(m.data.photo)} alt="" width="48" height="60" loading="lazy" />
                   : <span class="ini">{initials(m.data.name)}</span>)}
               </span>
               <span class="faces-label">{team.length} {team.length === 1 ? 'lawyer' : 'lawyers'} in this practice</span>
@@ -114,7 +115,7 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
   .ph-lede { font-size: 1.15rem; line-height: 1.6; color: var(--ink-2); margin: 0 0 28px; }
   .faces { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; text-decoration: none; color: var(--ink); }
   .stack { display: flex; }
-  .stack img, .stack .ini { width: 44px; height: 55px; object-fit: cover; object-position: center 20%; filter: grayscale(1) brightness(1.08) contrast(.9); border: 2px solid var(--paper-2); margin-left: -10px; background: #333; transition: filter .3s, transform .3s var(--ease); }
+  .stack img, .stack .ini { width: 44px; height: 55px; object-fit: cover; object-position: center 20%; filter: grayscale(1) brightness(var(--pb, 1.08)) contrast(var(--pc, .9)); border: 2px solid var(--paper-2); margin-left: -10px; background: #333; transition: filter .3s, transform .3s var(--ease); }
   .stack > :first-child { margin-left: 0; }
   .stack .ini { display: grid; place-items: center; font-family: var(--display); font-size: .8rem; letter-spacing: .08em; }
   .faces:hover .stack img { filter: grayscale(0); }

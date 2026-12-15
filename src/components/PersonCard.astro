@@ -1,5 +1,6 @@
 ---
 import { initials, type Person } from '../data/people';
+import { toneStyle } from '../data/photo-tone';
 interface Props { person: Person }
 const { person } = Astro.props;
 const d = person.data;
@@ -9,7 +10,7 @@ const label = d.founder ? (d.emeritus ? 'Founding Partner, Emeritus' : 'Founding
 <Tag class="person" href={d.noBio ? undefined : `/people/${person.id}/`}>
   <div class="photo">
     {(d.cardPhoto ?? d.photo)
-      ? <img src={d.cardPhoto ?? d.photo} alt={`Portrait of ${d.name}`} loading="lazy" width="400" height="500" />
+      ? <img src={d.cardPhoto ?? d.photo} style={toneStyle(d.cardPhoto ?? d.photo)} alt={`Portrait of ${d.name}`} loading="lazy" width="400" height="500" />
       : <span aria-hidden="true">{initials(d.name)}</span>}
   </div>
   <p class="name">{d.name}</p>
@@ -28,7 +29,7 @@ const label = d.founder ? (d.emeritus ? 'Founding Partner, Emeritus' : 'Founding
     margin-bottom: 14px;
     border-radius: var(--radius);
   }
-  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; filter: grayscale(1) brightness(1.08) contrast(.9); transition: transform .6s var(--ease), filter .4s; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; filter: grayscale(1) brightness(var(--pb, 1.08)) contrast(var(--pc, .9)); transition: transform .6s var(--ease), filter .4s; }
   .photo span { font-family: var(--display); font-size: 2.8rem; color: var(--ink-2); letter-spacing: .1em; }
   /* Thin sandstone bar slides in under the photo on hover */
   .photo::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--clay); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
