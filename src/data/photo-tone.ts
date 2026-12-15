@@ -16,7 +16,7 @@ const tones: Record<string, [number, number]> = {
   '/people/matthew-church.jpg': [1.04, 0.98],
   '/people/meg-kelly.jpg': [1.01, 1.12],
   '/people/mitch-longson.jpg': [0.98, 1.18],
-  '/people/sara-blamires.jpg': [1.3, 0.78],
+  '/people/sara-blamires.jpg': [1.18, 0.86],
   '/people/steven-bednar.jpg': [1.07, 0.89],
   '/people/taylor-kordsiemon.jpg': [1.08, 0.82],
   '/people/trent-ferrin.jpg': [1.08, 1.0],
