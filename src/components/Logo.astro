@@ -1,13 +1,14 @@
 ---
 // MCBB logo (option C): the four initials in a ruled square, a thin rule, then the firm name.
 // Drawn in CSS so it stays sharp at any size and inherits the text color (black on white, white on black).
-// Replace with the firm's final vector logo when it's ready.
-interface Props { size?: 'sm' | 'md'; showName?: boolean }
-const { size = 'md', showName = true } = Astro.props;
+// Logo option 1 (Dec. 15, 2026): sandstone ampersand. layout="stacked" puts the square above the name;
+// showName={false} gives the square alone (phone header, footer, browser tab).
+interface Props { size?: 'sm' | 'md'; showName?: boolean; layout?: 'row' | 'stacked'; squareOnPhone?: boolean }
+const { size = 'md', showName = true, layout = 'row', squareOnPhone = false } = Astro.props;
 ---
-<span class={`logo logo--${size}`}>
+<span class:list={['logo', `logo--${size}`, { 'logo--stacked': layout === 'stacked', 'logo--sq-phone': squareOnPhone }]}>
   <span class="mono" aria-hidden="true"><span>M</span><span>C</span><span>B</span><span>B</span></span>
-  {showName && <><span class="rule" aria-hidden="true"></span><span class="nm">Manning Curtis<br />Bradshaw &amp; Bednar</span></>}
+  {showName && <><span class="rule" aria-hidden="true"></span><span class="nm">Manning Curtis<br />Bradshaw <span class="amp">&amp;</span> Bednar</span></>}
 </span>
 
 <style>
@@ -27,7 +28,10 @@ const { size = 'md', showName = true } = Astro.props;
     font-family: var(--display); font-weight: 400; text-transform: uppercase;
     letter-spacing: .16em; font-size: var(--n); line-height: 1.45; white-space: nowrap;
   }
+  .amp { color: var(--clay); }
+  .logo--stacked { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .logo--stacked .rule { display: none; }
   .logo--md { --m: 64px; --n: 14.5px; gap: 19px; }
   .logo--sm { --m: 44px; --n: 11px; gap: 13px; }
-  @media (max-width: 420px) { .logo--md { --m: 44px; --n: 10.5px; gap: 12px; } }
+  @media (max-width: 420px) { .logo--md { --m: 44px; --n: 10.5px; gap: 12px; } .logo--sq-phone .rule, .logo--sq-phone .nm { display: none; } }
 </style>
