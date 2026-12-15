@@ -2,7 +2,6 @@
 import PageHero from '../components/PageHero.astro';
 import { pageImages } from '../data/images';
 import Base from '../layouts/Base.astro';
-import { PREVIEW } from '../data/site';
 
 // Newest first. Add items here; anything older than a few years probably belongs off the site.
 const items: { date: string; title: string; summary: string; href?: string }[] = [
@@ -25,7 +24,6 @@ const fmt = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('en-US',
   />
   <section class="section">
     <div class="wrap narrow">
-      {PREVIEW && <p class="draft-note"><strong>Draft note:</strong> Per Katrina, items before 2023 were removed except the Braun verdict. Still to add: an announcement for each lawyer who joined in the last few years (we need their start dates), plus the office move and recent results. Post updates quarterly.</p>}
       <ol class="news">
         {items.map((n) => (
           <li>
