@@ -1,7 +1,7 @@
 // Practice-area pages. Text is copied from mc2b.com (Sept. 2026) unless a `draft` note says otherwise.
 // `match` decides which lawyers appear on the page, based on the practice areas listed in their bios.
 
-export type Section = { heading: string; body?: string[]; list?: string[] };
+export type Section = { heading: string; body?: string[]; list?: string[]; terms?: { term: string; text: string }[] };
 export type Practice = {
   slug: string;
   oldPaths: string[];
@@ -237,9 +237,11 @@ export const practices: Practice[] = [
         heading: 'How we work with lead counsel',
         body: [
           'Local counsel arrangements vary, and we do not impose a single model.',
-          'Sponsorship and filing support. Pro hac vice sponsorship, appearance of record, electronic filing, service, and compliance with local rules and standing orders. Lead counsel runs the case.',
-          'Working local counsel. Everything above, plus hearings, local motion practice, discovery disputes, and depositions in Utah, and a read on how a particular judge is likely to receive an argument.',
-          'Full co-counsel. Shared responsibility for strategy, briefing, expert work, and trial, divided by agreement.',
+        ],
+        terms: [
+          { term: 'Sponsorship and filing support', text: 'Pro hac vice sponsorship, appearance of record, electronic filing, service, and compliance with local rules and standing orders. Lead counsel runs the case.' },
+          { term: 'Working local counsel', text: 'Everything above, plus hearings, local motion practice, discovery disputes, and depositions in Utah, and a read on how a particular judge is likely to receive an argument.' },
+          { term: 'Full co-counsel', text: 'Shared responsibility for strategy, briefing, expert work, and trial, divided by agreement.' },
         ],
       },
       { heading: 'Pro hac vice admission in Utah', body: ['We sponsor out-of-state lawyers for pro hac vice admission in the District of Utah and in the Utah state courts. We prepare and file the application, tell you what each court requires of you and of us, and stay on as counsel of record for the life of the case.'] },

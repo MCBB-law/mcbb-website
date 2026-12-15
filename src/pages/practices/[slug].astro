@@ -22,6 +22,12 @@ const EM: Record<string, number> = { A: .728, B: .611, C: .701, D: .711, E: .581
 const wordEm = (w: string) => [...w.toUpperCase()].reduce((t, c) => t + (EM[c] ?? .7), 0);
 const longestWord = Math.max(...practice.title.split(/\s+/).map(wordEm)).toFixed(3);
 const contactEmail = practice.email ?? site.email;
+// Contact card: pull "Name at name@mc2b.com" pairs out of the practice's contact sentence and show each as a row.
+const allPeople = await getPeople();
+const contacts = [...(practice.contact ?? '').matchAll(/([A-Z][\w.]+(?: [A-Z][\w.]+)*) at ([\w.]+@mc2b\.com)/g)].map((m) => {
+  const person = allPeople.find((p) => p.data.email?.toLowerCase() === m[2].toLowerCase());
+  return { name: m[1], email: m[2], href: person && !person.data.noBio ? `/people/${person.id}/` : undefined, photo: person?.data.cardPhoto ?? person?.data.photo };
+});
 const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ text: x.heading, id: x.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '') }));
 ---
 <Base title={practice.title} metaTitle={practice.metaTitle} description={practice.metaDescription ?? practice.summary}>
@@ -58,9 +64,22 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
         <div class="stick">
         <div class="card talk">
           <p class="eyebrow">Talk to our team</p>
-          {practice.contact
+          {contacts.length > 0 ? (
+            <ul class="who">
+              {contacts.map((c) => (
+                <li>
+                  <span class="av">{c.photo ? <img src={c.photo} style={toneStyle(c.photo)} alt="" loading="lazy" /> : initials(c.name)}</span>
+                  <span class="wn">
+                    {c.href ? <a class="nm" href={c.href}>{c.name}</a> : <span class="nm">{c.name}</span>}
+                    <a class="em" href={`mailto:${c.email}`}>{c.email}</a>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          ) : practice.contact
             ? <p set:html={contactLine(practice.contact)} />
-            : <p>To speak with a lawyer in this practice, email <a href={`mailto:${contactEmail}`}>{contactEmail}</a> or call <a href={site.phoneHref}>{site.phone}</a>.</p>}
+            : <p>Email <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.</p>}
+          <p class="tel">Main office <a href={site.phoneHref}>{site.phone}</a></p>
           <a class="btn" href="/contact/">Contact us</a>
         </div>
         </div>
@@ -92,6 +111,7 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
             <>
               {s.heading && <h2 id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}>{s.heading}</h2>}
               {s.body?.map((para) => <p set:html={inline(para)} />)}
+              {s.terms && <dl class="terms">{s.terms.map((t) => <div><dt>{t.term}</dt><dd set:html={inline(t.text)} /></div>)}</dl>}
               {s.list && <ul class="cols">{s.list.map((li) => <li set:html={inline(li)} />)}</ul>}
             </>
           ))}
@@ -164,6 +184,18 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
   .prose.rest > p:first-of-type { font-size: inherit; line-height: inherit; color: inherit; }
   .prose.rest > p:first-child { margin-top: 0; }
   .talk p:not(.eyebrow) { font-size: .95rem; }
+  .who { list-style: none; margin: 4px 0 0; padding: 0; }
+  .who li { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); }
+  .who li:last-child { border-bottom: 1px solid var(--line); }
+  .who .av { width: 44px; height: 55px; flex: none; overflow: hidden; background: #e4e4e1; display: grid; place-items: center; font-family: var(--display); font-size: .8rem; color: var(--ink-2); }
+  .who .av img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; filter: grayscale(1) brightness(var(--pb, 1.08)) contrast(var(--pc, .9)); }
+  .who .wn { display: flex; flex-direction: column; min-width: 0; }
+  .who .nm { color: var(--ink); font-weight: 500; text-decoration: none; }
+  .who a.nm:hover { color: var(--clay-dark); }
+  .who .em { font-size: .84rem; color: var(--muted); text-decoration: none; overflow-wrap: anywhere; }
+  .who .em:hover { color: var(--ink); text-decoration: underline; }
+  .talk .tel { margin: 16px 0 20px; font-size: .9rem; color: var(--muted); }
+  .talk .tel a { color: var(--ink); text-decoration: none; margin-left: 6px; }
   .others ul { list-style: none; padding: 0; margin: 0; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
   .others ul.line-grid { background: none; border: 0; gap: 0; }
   .others li { margin: 0 -1px -1px 0; border: 1px solid var(--line); background: var(--paper); }
@@ -172,4 +204,9 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
   .others .arrow { transition: transform .25s var(--ease); }
   .others a:hover .arrow { transform: translateX(5px); }
   @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .stick { position: static; max-height: none; } .toc { display: none; } }
+  .terms { margin: 1.4rem 0 0; }
+  .terms > div { border-top: 1px solid var(--line); padding: 16px 0; }
+  .terms > div:last-child { border-bottom: 1px solid var(--line); }
+  .terms dt { font-family: var(--sans); font-size: .78rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--clay-dark); margin: 0 0 6px; }
+  .terms dd { margin: 0; }
 </style>
