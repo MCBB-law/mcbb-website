@@ -8,7 +8,7 @@ const Tag = d.noBio ? 'div' : 'a';
 const label = d.founder ? (d.emeritus ? 'Founding Partner, Emeritus' : 'Founding Partner') : d.title;
 ---
 <Tag class="person" href={d.noBio ? undefined : `/people/${person.id}/`}>
-  <div class="photo">
+  <div class:list={['photo', { zoomout: d.photoZoomOut }]}>
     {(d.cardPhoto ?? d.photo)
       ? <img src={d.cardPhoto ?? d.photo} style={toneStyle(d.cardPhoto ?? d.photo)} alt={`Portrait of ${d.name}`} loading="lazy" width="400" height="500" />
       : <span aria-hidden="true">{initials(d.name)}</span>}
@@ -30,6 +30,10 @@ const label = d.founder ? (d.emeritus ? 'Founding Partner, Emeritus' : 'Founding
     border-radius: var(--radius);
   }
   .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; filter: grayscale(1) brightness(var(--pb, 1.08)) contrast(var(--pc, .9)); transition: transform .6s var(--ease), filter .4s; }
+  /* Zoomed-out photo (tightly cropped originals): shrink it toward the bottom and fade its edges into a plain gray backdrop */
+  .zoomout { background: radial-gradient(120% 90% at 50% 70%, #9a9a9a, #6c6c6c); }
+  .zoomout img { object-position: center 30%; transform: scale(.82); transform-origin: 50% 100%; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 18%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to bottom, transparent 0, #000 18%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); mask-composite: intersect; }
+  .person:hover .zoomout img { transform: scale(.85); }
   .photo span { font-family: var(--display); font-size: 2.8rem; color: var(--ink-2); letter-spacing: .1em; }
   /* Thin sandstone bar slides in under the photo on hover */
   .photo::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--clay); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }

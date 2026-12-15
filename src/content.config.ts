@@ -13,6 +13,7 @@ const people = defineCollection({
     founder: z.boolean().default(false),
     emeritus: z.boolean().default(false), // retired; card reads "Founding Partner, Emeritus"
     noBio: z.boolean().default(false),
+    photoZoomOut: z.boolean().default(false), // tightly cropped photo: show it smaller, with a soft fill above
     outsidePhotos: z.array(z.string()).optional(), // out-of-office photos: bio row + Careers gallery    // card only, no bio page
     phone: z.string().optional(),
     email: z.string().optional(),

@@ -13,12 +13,25 @@ export async function getPeople(): Promise<Person[]> {
 export const practiceSlugsFor = (p: Person) =>
   practices.filter((pr) => p.data.practiceAreas.some((a) => pr.match.test(a))).map((pr) => pr.slug);
 
-// Equity partners. Each practice page leads with one of them (the first
-// alphabetically among that practice's lawyers); everyone else stays alphabetical.
+// Equity partners. Each practice page leads with one of them: the one named in
+// practiceLeads below, or else the first alphabetically among that practice's lawyers.
+// Everyone else stays alphabetical.
 export const equityPartners = ['alan-bradshaw', 'matthew-church', 'chad-derum', 'trevor-lee', 'mitch-longson'];
 
-export const leadWithEquityPartner = (team: Person[]): Person[] => {
-  const i = team.findIndex((p) => equityPartners.includes(p.id));
+// Who leads each practice page (Trevor, Dec. 15, 2026).
+export const practiceLeads: Record<string, string> = {
+  'business-litigation': 'trevor-lee',
+  'constitutional-municipal-litigation': 'matthew-church',
+  'labor-employment': 'mitch-longson',
+  'insurance-coverage': 'alan-bradshaw',
+  'intellectual-property': 'trevor-lee',
+  'bankruptcy-restructuring': 'trevor-lee',
+};
+
+export const leadWithEquityPartner = (team: Person[], practiceSlug?: string): Person[] => {
+  const lead = practiceSlug ? practiceLeads[practiceSlug] : undefined;
+  let i = lead ? team.findIndex((p) => p.id === lead) : -1;
+  if (i < 0) i = team.findIndex((p) => equityPartners.includes(p.id));
   return i <= 0 ? team : [team[i], ...team.slice(0, i), ...team.slice(i + 1)];
 };
 

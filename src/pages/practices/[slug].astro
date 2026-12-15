@@ -11,7 +11,10 @@ export function getStaticPaths() {
   return practices.map((p) => ({ params: { slug: p.slug }, props: { practice: p } }));
 }
 const { practice } = Astro.props as { practice: Practice };
-const team = leadWithEquityPartner((await getPeople()).filter((p) => practiceSlugsFor(p).includes(practice.slug)));
+const team = leadWithEquityPartner((await getPeople()).filter((p) => practiceSlugsFor(p).includes(practice.slug)), practice.slug);
+// The first intro paragraph sits beside the contact card; the lawyers come next, then the rest of the text.
+const [lead, ...rest] = practice.intro;
+const hasRest = rest.length > 0 || !!practice.figure || practice.sections.length > 0 || (practice.outro?.length ?? 0) > 0;
 const others = practices.filter((p) => p.slug !== practice.slug);
 // Width of the title's longest word, in em, measured from the heading font (Jost, uppercase, as styled).
 // The heading shrinks only when that word would be wider than its column.
@@ -44,35 +47,15 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
     </div>
   </section>
 
-  <section class="section">
+  <section class="section intro-sec">
     <div class="wrap layout">
       <article class="prose reveal">
         {PREVIEW && practice.draft && <p class="draft-note"><strong>Draft note:</strong> {practice.draft}</p>}
-        {practice.intro.map((para) => <p set:html={inline(para)} />)}
-        {practice.figure && (
-          <figure class="figure">
-            <img src={practice.figure.src} alt={practice.figure.alt} loading="lazy" />
-            <figcaption>{practice.figure.caption}</figcaption>
-          </figure>
-        )}
-        {practice.sections.map((s) => (
-          <>
-            {s.heading && <h2 id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}>{s.heading}</h2>}
-            {s.body?.map((para) => <p set:html={inline(para)} />)}
-            {s.list && <ul class="cols">{s.list.map((li) => <li set:html={inline(li)} />)}</ul>}
-          </>
-        ))}
-        {practice.outro?.map((para) => <p set:html={inline(para)} />)}
+        {lead && <p set:html={inline(lead)} />}
       </article>
 
       <aside>
         <div class="stick">
-        {sectionLinks.length >= 3 && (
-          <nav class="toc" aria-label="On this page">
-            <p class="eyebrow">On this page</p>
-            <ul>{sectionLinks.map((l) => <li><a href={`#${l.id}`}>{l.text}</a></li>)}</ul>
-          </nav>
-        )}
         <div class="card talk">
           <p class="eyebrow">Talk to our team</p>
           {practice.contact
@@ -86,10 +69,42 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
   </section>
 
   {team.length > 0 && (
-    <section class="section section--tint" id="team">
+    <section class="section section--tint team-band" id="team">
       <div class="wrap">
         <p class="eyebrow">Lawyers in this practice</p>
-        <div class="grid grid-4 reveal-stagger">{team.map((p) => <PersonCard person={p} />)}</div>
+        <div class="grid team-grid reveal-stagger">{team.map((p) => <PersonCard person={p} />)}</div>
+      </div>
+    </section>
+  )}
+
+  {hasRest && (
+    <section class="section rest-sec">
+      <div class="wrap layout">
+        <article class="prose rest reveal">
+          {rest.map((para) => <p set:html={inline(para)} />)}
+          {practice.figure && (
+            <figure class="figure">
+              <img src={practice.figure.src} alt={practice.figure.alt} loading="lazy" />
+              <figcaption>{practice.figure.caption}</figcaption>
+            </figure>
+          )}
+          {practice.sections.map((s) => (
+            <>
+              {s.heading && <h2 id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}>{s.heading}</h2>}
+              {s.body?.map((para) => <p set:html={inline(para)} />)}
+              {s.list && <ul class="cols">{s.list.map((li) => <li set:html={inline(li)} />)}</ul>}
+            </>
+          ))}
+          {practice.outro?.map((para) => <p set:html={inline(para)} />)}
+        </article>
+        <aside>
+          {sectionLinks.length >= 3 && (
+            <nav class="toc" aria-label="On this page">
+              <p class="eyebrow">On this page</p>
+              <ul>{sectionLinks.map((l) => <li><a href={`#${l.id}`}>{l.text}</a></li>)}</ul>
+            </nav>
+          )}
+        </aside>
       </div>
     </section>
   )}
@@ -143,6 +158,11 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
   .cols { padding-left: 0 !important; }
   .cols { columns: 2 260px; column-gap: 32px; }
   .cols li { break-inside: avoid; }
+  .intro-sec { padding-bottom: clamp(40px, 5vw, 64px); }
+  .team-band .team-grid { margin-top: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 32px 24px; }
+  .rest-sec .toc { position: sticky; top: 110px; }
+  .prose.rest > p:first-of-type { font-size: inherit; line-height: inherit; color: inherit; }
+  .prose.rest > p:first-child { margin-top: 0; }
   .talk p:not(.eyebrow) { font-size: .95rem; }
   .others ul { list-style: none; padding: 0; margin: 0; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
   .others ul.line-grid { background: none; border: 0; gap: 0; }
