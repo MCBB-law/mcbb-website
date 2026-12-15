@@ -23,7 +23,7 @@ const sections = parts.slice(1).map((h) => ({ html: h, title: (h.match(/<h2[^>]*
 // An entry written as "School\" + new line + "Degree · Year" shows the school on top and the details below in gray.
 const sideSections = sections.filter((x) => SIDE.test(x.title)).map((x) => ({ ...x, html: x.html.replace(/<li>([^<]+)<br\s*\/?>\s*([^<]+)/g, '<li><span class="sc">$1</span><span class="mj">$2</span>') }));
 const mainSections = sections.filter((x) => !SIDE.test(x.title));
-// Layout B (Dec. 15, 2026): each section gets a row with its heading on the left and the text on the right.
+// Layout X (Dec. 15, 2026): each section gets a small heading above its text, with a thin rule between sections.
 const secRow = (head: string, body: string) => `<section class="sec">${head}<div class="sec-body">${body}</div></section>`;
 const bioRows = (intro.trim() ? secRow('<h2>Overview</h2>', intro) : '') + mainSections.map((x) => { const m = x.html.match(/^(<h2[^>]*>[\s\S]*?<\/h2>)([\s\S]*)$/); return m ? secRow(m[1], m[2]) : x.html; }).join('');
 const mine = practiceSlugsFor(person);
@@ -160,9 +160,9 @@ const personSchema = {
   .practice-links a:hover .arrow { opacity: 1; transform: none; }
 
   /* Bio body (Markdown) */
-  .bio :global(.sec) { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 28px; border-top: 1px solid var(--line); padding: 28px 0; }
+  .bio :global(.sec) { display: grid; grid-template-columns: 1fr; gap: 10px; border-top: 1px solid var(--line); padding: 28px 0; }
   .bio :global(.sec:first-of-type) { border-top: 0; padding-top: 0; }
-  .bio :global(.sec h2) { margin: 0 !important; font-size: .8rem; line-height: 1.5; padding-top: .25em; }
+  .bio :global(.sec h2) { margin: 0 !important; font-size: .74rem; letter-spacing: .16em; line-height: 1.5; padding-top: .25em; color: var(--clay-dark); }
   .bio :global(.sec-body > :last-child) { margin-bottom: 0; }
   .cases { list-style: none; margin: 0; padding: 0; }
   .bio .cases li { border: 0; border-bottom: 1px solid var(--line); padding: 0 0 18px; margin: 0 0 18px; }
