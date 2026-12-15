@@ -24,6 +24,13 @@ const people = defineCollection({
     draftNote: z.string().optional(),   // shown only in preview mode
     metaTitle: z.string().optional(),       // full browser-tab / search-result title, used as is
     metaDescription: z.string().optional(), // search-result description
+    // "Selected cases" on the bio: case name, court line, one-line result, and PDF links (files in public/cases/).
+    cases: z.array(z.object({
+      name: z.string(),
+      court: z.string(),
+      result: z.string(),
+      links: z.array(z.object({ label: z.string(), href: z.string() })).default([]),
+    })).optional(),
   }),
 });
 

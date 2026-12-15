@@ -11,6 +11,35 @@ practiceAreas: [Commercial Litigation, Appellate, Intellectual Property and Tech
 oldPath: /trevor-lee
 metaTitle: "Trevor J. Lee | Utah Trial & Appellate Attorney | MCBB"
 metaDescription: "Trevor J. Lee is a partner at MCBB in Salt Lake City and a trial and appellate lawyer in commercial, IP, construction, and bankruptcy disputes."
+cases:
+  - name: "Perez v. Barrick Goldstrike Mines, Inc."
+    court: "District of Nevada · Ninth Circuit, 2024"
+    result: "Tried an FMLA case for the employer to a defense jury verdict. The Ninth Circuit affirmed in a published opinion."
+    links: [{ label: "Ninth Circuit opinion", href: "/cases/perez-v-barrick-9th-cir-2024.pdf" }]
+  - name: "Kane County v. United States"
+    court: "Tenth Circuit · 2024 · Published"
+    result: "Reversed the denial of conservation groups’ motion to intervene on the scope of R.S. 2477 road claims."
+    links: [{ label: "Opinion", href: "/cases/kane-county-v-us-10th-cir-2024.pdf" }]
+  - name: "State v. Blackwing"
+    court: "Utah Supreme Court · 2025 UT 60"
+    result: "On the State’s interlocutory appeal, the court affirmed the exclusion of a prior conviction under rule 403."
+    links: [{ label: "Opinion", href: "/cases/state-v-blackwing-utah-2025.pdf" }]
+  - name: "Maxwell Masonry v. North Ridge Construction"
+    court: "Utah Court of Appeals · 2022 UT App 109"
+    result: "Reversed a ruling that neither side prevailed, held the general contractor was the prevailing party, and awarded its attorney fees at trial and on appeal."
+    links: [{ label: "Opinion", href: "/cases/maxwell-masonry-v-north-ridge-2022-ut-app-109.pdf" }]
+  - name: "Sodhi v. Rosen"
+    court: "Ninth Circuit · 2021 · Pro bono"
+    result: "Won a remand of a Convention Against Torture claim for a permanent resident facing deportation to India."
+    links: [{ label: "Opinion", href: "/cases/sodhi-v-rosen-9th-cir-2021.pdf" }]
+  - name: "Southern Utah Wilderness Alliance v. Bureau of Land Management"
+    court: "District of Utah · 2021"
+    result: "Won review of agency action: the court held that BLM acted arbitrarily by not analyzing, under NEPA and FLPMA, the effects of its decision on an adjacent wilderness study area."
+    links: [{ label: "Decision", href: "/cases/suwa-v-blm-d-utah-2021.pdf" }]
+  - name: "Kane County v. United States"
+    court: "Tenth Circuit · 2019 · Published"
+    result: "Reversed the denial of intervention as of right for conservation groups in R.S. 2477 litigation."
+    links: [{ label: "Opinion", href: "/cases/kane-county-v-us-10th-cir-2019.pdf" }]
 ---
 
 Trevor J. Lee is a partner at Manning Curtis Bradshaw & Bednar. Trevor is a trial and appellate litigator, and has experience in a wide range of industries, including construction, biotech, public lands, computer science, life sciences, pharmaceuticals, financial services, and consumer products, among others. Trevor’s clients range from Fortune 500 companies, to small businesses and nonprofits, to closely held businesses and individuals.
@@ -39,6 +68,10 @@ Outside of the office, Trevor enjoys skiing, mountain biking, backpacking, and f
 
 - United States District Court for the District of Utah
 - United States Court of Appeals for the Ninth Circuit
+
+## Recognition
+
+- The Legal 500 United States, Commercial Disputes, Salt Lake City (2026)
 
 ## Professional Affiliations
 
