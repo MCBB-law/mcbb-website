@@ -42,7 +42,7 @@ cases:
     links: [{ label: "Opinion", href: "/cases/kane-county-v-us-10th-cir-2019.pdf" }]
 ---
 
-Trevor J. Lee is a partner at Manning Curtis Bradshaw & Bednar. Trevor is a trial and appellate litigator, and has experience in a wide range of industries, including construction, biotech, public lands, computer science, life sciences, pharmaceuticals, financial services, and consumer products, among others. Trevor’s clients range from Fortune 500 companies, to small businesses and nonprofits, to closely held businesses and individuals.
+Trevor J. Lee is a partner at Manning Curtis Bradshaw & Bednar. Trevor is a trial and appellate litigator and a registered patent attorney with a degree in electrical engineering, and has experience in a wide range of industries, including construction, biotech, public lands, computer science, life sciences, pharmaceuticals, financial services, and consumer products, among others. Trevor’s clients range from Fortune 500 companies, to small businesses and nonprofits, to closely held businesses and individuals.
 
 Trevor’s work involves complex commercial and intellectual property disputes, including patent, copyright, trademark, trade secret, contract, property, partnership, and business disputes. Trevor has also represented entities and individuals in bankruptcy proceedings, including debtors, creditors, and trustees. Trevor regularly represents general contractors, owners, design professionals, and subcontractors in design and construction disputes. He has also represented clients in land use, tort, employment, election, administrative, and constitutional disputes. Trevor maintains a regular appellate practice, and is a Utah Appellate Roster Attorney and a Tenth Circuit Appellate CJA Panel Attorney. Trevor has briefed and argued cases in state and federal appellate courts across the country, including the Seventh Circuit Court of Appeals, the Ninth Circuit Court of Appeals, the Tenth Circuit Court of Appeals, the Utah Court of Appeals, and the Utah Supreme Court.
 
@@ -63,13 +63,14 @@ Outside of the office, Trevor enjoys skiing, mountain biking, backpacking, and f
 
 - Utah (2018)
 - California (2014)
+- United States Patent and Trademark Office (registered patent attorney)
 
 ## Clerkships
 
 - United States District Court for the District of Utah
 - United States Court of Appeals for the Ninth Circuit
 
-## Recognition
+## Professional Recognitions and Honors
 
 - The Legal 500 United States, Commercial Disputes, Salt Lake City (2026)
 
@@ -79,6 +80,6 @@ Outside of the office, Trevor enjoys skiing, mountain biking, backpacking, and f
 - Executive Committee of the Appellate Practice Section of the Utah Bar
 - Utah Appellate Roster Attorney
 - Tenth Circuit CJA Panel Attorney
-- Utah Supreme Court Advisory Committee on the Rules of Civil Procedure
+- Former member, Utah Supreme Court Advisory Committee on the Rules of Civil Procedure
 - Board Member of the Utah Chapter of the Federal Bar Association
 - David K. Watkiss-Sutherland II Inn of Court
