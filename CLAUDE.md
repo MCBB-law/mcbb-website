@@ -43,7 +43,7 @@ Education entries in a bio are written as two lines: the school, ending with a b
   B.S., Electrical Engineering · 2007
 ```
 
-Lawyers are listed together (partners and associates), alphabetical by last name, on the People page, the home page, and each practice page. Each practice page leads with an equity partner (the first alphabetically in that practice; list in `src/data/people.ts`), then everyone else alphabetically.
+Lawyers are listed together (partners and associates), alphabetical by last name, on the People page, the home page, and each practice page. Each practice page leads with an equity partner: the one named in `practiceLeads` in `src/data/people.ts`, or else the first equity partner alphabetically in that practice. Everyone else follows alphabetically.
 
 ## Design (black-and-white redesign)
 
