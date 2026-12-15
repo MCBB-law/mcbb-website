@@ -54,3 +54,12 @@ Spares in `photos/` if we want to swap: dark snow peaks (Sylwia Bartyzel, the fi
 Lighter photos (Dec. 4, 2026): the Home, About, Careers, Contact, News, and Practices banners were lightened (shadows lifted) so the site feels less dark; the white text and dark shading over them are unchanged.
 To swap a photo, ask Claude, or replace the file in `public/images/` with a black-and-white JPG of the same name.
 - Sara Blamires (added Nov. 11, 2026): bio copied word for word from mc2b.com. Her photo is a temporary one from her LinkedIn profile (mc2b.com has only a stock gavel image). Replace `public/people/sara-blamires.jpg` with her firm headshot before launch.
+
+## Katrina's review (Dec. 4, 2026), changes made Dec. 14
+- Lawyers' practice areas under their name on each bio now link to the matching practice page.
+- Home page intro and About page intro lines run wider instead of wrapping early.
+- Practice-page sidebar now scrolls with the page instead of staying fixed with its own scroll bar.
+- News: removed items older than 2023 except the Braun verdict; added Sara Blamires's arrival (Sept. 15, 2026). Still needed: announcements for other recent hires (start dates from Katrina).
+- Out-of-office photos: add `outsidePhotos:` to a bio's front matter (files in `public/outside/`). They show as a row under that bio and in the Careers gallery, in black and white with color on hover. Location data is stripped from the photos.
+- LeGrand R. Curtis added as Founding Partner, Emeritus (card only, no bio page, matching mc2b.com).
+- Kept as is by Trevor's decision: the logo and colors. Client list on About still needs the partners.

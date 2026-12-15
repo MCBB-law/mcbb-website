@@ -130,7 +130,7 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
   .toc a:hover { color: var(--ink); border-left-color: var(--ink); }
   .prose :global(h2[id]) { scroll-margin-top: 100px; }
   aside { align-self: stretch; }
-  .stick { position: sticky; top: 100px; max-height: calc(100vh - 120px); overflow-y: auto; }
+  .stick { position: static; }
   .figure { margin: 2.4em 0; border: 1px solid var(--line); background: #fff; padding: clamp(16px, 3vw, 32px); }
   .figure img { width: 100%; max-width: 520px; margin: 0 auto; }
   .figure figcaption { margin-top: 14px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); text-align: center; }

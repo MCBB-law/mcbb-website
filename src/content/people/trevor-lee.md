@@ -6,6 +6,7 @@ phone: 801-303-0049
 email: tlee@mc2b.com
 photo: /people/trevor-lee.jpg
 cardPhoto: /people/trevor-lee-card.jpg
+outsidePhotos: [/outside/trevor-lee-1.jpg, /outside/trevor-lee-2.jpg, /outside/trevor-lee-3.jpg, /outside/trevor-lee-4.jpg]
 practiceAreas: [Commercial Litigation, Appellate, Intellectual Property and Technology, Construction, Bankruptcy, Utah Local Counsel]
 oldPath: /trevor-lee
 metaTitle: "Trevor J. Lee | Utah Trial & Appellate Attorney | MCBB"

@@ -12,7 +12,8 @@ const people = defineCollection({
     title: z.enum(['Partner', 'Associate', 'Of Counsel']),
     founder: z.boolean().default(false),
     emeritus: z.boolean().default(false), // retired; card reads "Founding Partner, Emeritus"
-    noBio: z.boolean().default(false),    // card only, no bio page
+    noBio: z.boolean().default(false),
+    outsidePhotos: z.array(z.string()).optional(), // out-of-office photos: bio row + Careers gallery    // card only, no bio page
     phone: z.string().optional(),
     email: z.string().optional(),
     photo: z.string().optional(),  // URL or /people/file.jpg in public/
