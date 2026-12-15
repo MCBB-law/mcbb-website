@@ -18,11 +18,14 @@ const { Content } = await render(person);
 const SIDE = /^(education|licenses|clerkship|languages|professional affiliations|professional recognitions)/i;
 const bioHtml: string = (person as any).rendered?.html ?? '';
 const parts = bioHtml.split(/(?=<h2[\s>])/);
-const intro = (parts[0] ?? '').replace('<p>', '<p class="lead">');
+const intro = parts[0] ?? '';
 const sections = parts.slice(1).map((h) => ({ html: h, title: (h.match(/<h2[^>]*>([\s\S]*?)<\/h2>/)?.[1] ?? '').replace(/<[^>]+>/g, '').trim() }));
 // An entry written as "School\" + new line + "Degree · Year" shows the school on top and the details below in gray.
 const sideSections = sections.filter((x) => SIDE.test(x.title)).map((x) => ({ ...x, html: x.html.replace(/<li>([^<]+)<br\s*\/?>\s*([^<]+)/g, '<li><span class="sc">$1</span><span class="mj">$2</span>') }));
 const mainSections = sections.filter((x) => !SIDE.test(x.title));
+// Layout B (Dec. 15, 2026): each section gets a row with its heading on the left and the text on the right.
+const secRow = (head: string, body: string) => `<section class="sec">${head}<div class="sec-body">${body}</div></section>`;
+const bioRows = (intro.trim() ? secRow('<h2>Overview</h2>', intro) : '') + mainSections.map((x) => { const m = x.html.match(/^(<h2[^>]*>[\s\S]*?<\/h2>)([\s\S]*)$/); return m ? secRow(m[1], m[2]) : x.html; }).join('');
 const mine = practiceSlugsFor(person);
 const myPractices = practices.filter((p) => mine.includes(p.slug));
 const telHref = d.phone ? 'tel:+1' + d.phone.replace(/\D/g, '') : site.phoneHref;
@@ -62,7 +65,7 @@ const personSchema = {
     <div class="wrap layout">
       <article class="prose bio">
         {PREVIEW && d.draftNote && <p class="draft-note"><strong>Draft note:</strong> {d.draftNote}</p>}
-        {bioHtml ? <Fragment set:html={intro + mainSections.map((x) => x.html).join('')} /> : <Content />}
+        {bioHtml ? <Fragment set:html={bioRows} /> : <Content />}
       </article>
       <aside>
         <div class="side-creds">
@@ -140,7 +143,10 @@ const personSchema = {
   .practice-links a:hover .arrow { opacity: 1; transform: none; }
 
   /* Bio body (Markdown) */
-  .bio :global(p.lead) { font-size: 1.3rem; line-height: 1.55; color: var(--ink); }
+  .bio :global(.sec) { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 28px; border-top: 1px solid var(--line); padding: 28px 0; }
+  .bio :global(.sec:first-of-type) { border-top: 0; padding-top: 0; }
+  .bio :global(.sec h2) { margin: 0 !important; font-size: .8rem; line-height: 1.5; padding-top: .25em; }
+  .bio :global(.sec-body > :last-child) { margin-bottom: 0; }
   .bio :global(p) { font-size: 1.05rem; }
   .bio :global(h2) { font-size: 1.05rem; font-family: var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 2.4em 0 .8em; }
   .bio :global(h3) { font-size: 1.15rem; margin: 1.4em 0 .5em; }
@@ -158,7 +164,7 @@ const personSchema = {
 
   @media (max-width: 860px) {
     .bio-head { grid-template-columns: 180px 1fr; align-items: center; }
-    .bio :global(p.lead) { font-size: 1.15rem; }
+    .bio :global(.sec) { grid-template-columns: 1fr; gap: 10px; }
     .layout { grid-template-columns: 1fr; }
     aside .card { position: static; }
   }
