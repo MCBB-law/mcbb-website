@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import { toneStyle } from '../../data/photo-tone';
 import PersonCard from '../../components/PersonCard.astro';
 import { practices, type Practice } from '../../data/practices';
-import { getPeople, practiceSlugsFor, initials } from '../../data/people';
+import { getPeople, practiceSlugsFor, initials, leadWithEquityPartner } from '../../data/people';
 import { site, PREVIEW } from '../../data/site';
 import { inline, contactLine } from '../../data/inline';
 
@@ -11,7 +11,7 @@ export function getStaticPaths() {
   return practices.map((p) => ({ params: { slug: p.slug }, props: { practice: p } }));
 }
 const { practice } = Astro.props as { practice: Practice };
-const team = (await getPeople()).filter((p) => practiceSlugsFor(p).includes(practice.slug));
+const team = leadWithEquityPartner((await getPeople()).filter((p) => practiceSlugsFor(p).includes(practice.slug)));
 const others = practices.filter((p) => p.slug !== practice.slug);
 // Width of the title's longest word, in em, measured from the heading font (Jost, uppercase, as styled).
 // The heading shrinks only when that word would be wider than its column.
