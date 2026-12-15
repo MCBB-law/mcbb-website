@@ -4,8 +4,6 @@ import { pageImages } from '../data/images';
 import Base from '../layouts/Base.astro';
 import { site } from '../data/site';
 
-// Brand names only (no Inc./plc). Logos would need each client's written permission.
-const clients = ['Aon', 'bp', 'Franklin Covey', 'Intermountain Healthcare', 'Target', 'Workfront'];
 const proBono = [
   {
     title: 'Box Elder County data center challenge',
@@ -54,15 +52,6 @@ const proBono = [
     </div>
   </section>
 
-  <section class="section section--tint">
-    <div class="wrap">
-      <p class="eyebrow">Representative clients</p>
-      <h2>Trusted by national companies and local businesses</h2>
-      <p class="lede">We represent clients in healthcare, automotive, insurance, hospitality, energy, and professional services, including:</p>
-      <ul class="clients reveal-stagger">{clients.map((c) => <li><span>{c}</span></li>)}</ul>
-    </div>
-  </section>
-
   <section class="section">
     <div class="wrap">
       <p class="eyebrow">Pro bono</p>
@@ -77,21 +66,6 @@ const proBono = [
 
 <style>
   .section .lede { max-width: none; }
-  .clients {
-    list-style: none; padding: 0; margin: 2.6rem 0 0;
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-    border-top: 1px solid #cfcfcb; border-left: 1px solid #cfcfcb;
-  }
-  .clients li {
-    border-right: 1px solid #cfcfcb; border-bottom: 1px solid #cfcfcb;
-    min-height: 120px; display: grid; place-items: center; padding: 24px 16px; text-align: center;
-  }
-  .clients span {
-    font-family: var(--display); font-weight: 500; text-transform: uppercase;
-    letter-spacing: .2em; font-size: clamp(.9rem, 1.6vw, 1.15rem); color: #6b6b6b; transition: color .25s;
-  }
-  .clients li:hover span { color: var(--ink); }
-  @media (max-width: 640px) { .clients { grid-template-columns: repeat(2, minmax(0, 1fr)); } .clients li { min-height: 92px; } }
   .pb { margin-top: 2rem; }
   .pb p { margin: 0; color: var(--muted); }
 </style>
