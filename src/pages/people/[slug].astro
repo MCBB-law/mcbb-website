@@ -7,7 +7,7 @@ import { site, PREVIEW } from '../../data/site';
 
 export async function getStaticPaths() {
   const people = await getPeople();
-  return people.map((p) => ({ params: { slug: p.id }, props: { person: p } }));
+  return people.filter((p) => !p.data.noBio).map((p) => ({ params: { slug: p.id }, props: { person: p } }));
 }
 const { person } = Astro.props as { person: Person };
 const d = person.data;
