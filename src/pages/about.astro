@@ -58,6 +58,19 @@ const proBono = [
     </div>
   </section>
 
+  <section class="section bigcases">
+    <div class="wrap">
+      <p class="eyebrow">Small firm, big cases</p>
+      <h2 class="wide">Top-tier talent. Lean teams. Big-firm opponents.</h2>
+      <p class="lede2">We regularly go up against large regional and national firms, in Utah and across the country. Clients trust us with those cases because we compete with any firm on talent and beat them on value.</p>
+      <div class="cols3">
+        <div><p class="k">Jury trial · D. Utah · Tenth Circuit</p><p>Won a $37 million jury verdict against Medtronic for the inventor of a spine-surgery device, and defended it on appeal against a former Solicitor General of the United States.</p></div>
+        <div><p class="k">Bankruptcy</p><p>Counsel to the trustee in the Power Block Coin bankruptcy, litigating against regional and national firms.</p></div>
+        <div><p class="k">Trademark · N.D. California</p><p>Stepped in as trial counsel for Codex DNA in a trademark case in California federal court against Codexis, represented by Latham &amp; Watkins.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section section--tint probono">
     <div class="wrap">
       <p class="eyebrow">Pro bono</p>
@@ -88,4 +101,13 @@ const proBono = [
   .pb-item p { margin: 0; font-size: .95rem; color: var(--ink-2); }
   @media (max-width: 760px) { .pb { columns: 1; } }
   @media (max-width: 860px) { .practice-grid { grid-template-columns: 1fr; } }
+  .bigcases { border-top: 1px solid var(--line); }
+  .bigcases h2.wide { margin-top: .3em; max-width: 900px; }
+  .lede2 { font-size: 1.15rem; max-width: 52rem; color: var(--ink-2); }
+  .cols3 { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 2rem; border-top: 1px solid var(--line); }
+  .cols3 > div { padding: 20px 28px 0; border-left: 1px solid var(--line); }
+  .cols3 > div:first-child { border-left: 0; padding-left: 0; }
+  .cols3 .k { margin: 0 0 6px; font-size: .74rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--clay-dark); }
+  .cols3 p:not(.k) { color: var(--ink-2); margin: 0; }
+  @media (max-width: 860px) { .cols3 { grid-template-columns: 1fr; } .cols3 > div { border-left: 0; padding: 14px 0; } }
 </style>
