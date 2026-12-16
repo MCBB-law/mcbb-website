@@ -32,18 +32,13 @@ const featured = people;
   <section class="section" id="approach">
     <div class="wrap approach">
       <div class="reveal">
-        <p class="eyebrow">Our approach</p>
-        <h2>We do what<br />we do best.</h2>
+        <p class="eyebrow">Since 1997</p>
+        <h2>Big disputes.<br />Lean teams.</h2>
       </div>
-      <div class="points reveal-stagger">
-        <div>
-          <h3>Trial lawyers first</h3>
-          <p>We approach every case with the courtroom in mind. Opponents know we are prepared to try the case, and that shapes how cases resolve.</p>
-        </div>
-        <div>
-          <h3>Judgment over activity</h3>
-          <p>We focus on understanding the client’s objectives, evaluating risk realistically, and choosing strategies that advance outcomes, not just activity.</p>
-        </div>
+      <div class="story reveal">
+        <p class="big">For nearly thirty years, MCBB has handled some of Utah’s biggest commercial disputes.</p>
+        <p>Many of our lawyers trained at large national firms. We staff every case lean, so the lawyers you meet are the lawyers who do the work, and you get big-firm capability without big-firm overhead.</p>
+        <a class="more" href="/about/">About the firm <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
@@ -196,4 +191,7 @@ const featured = people;
   @media (max-width: 520px) { .team { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
   @media (max-width: 860px) { .approach { grid-template-columns: 1fr; } }
+  .story .big { font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.5; color: var(--ink); margin-top: 0; }
+  .story p { color: var(--ink-2); }
+  .more { display: inline-block; margin-top: 8px; font-size: .78rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; color: var(--ink); border-bottom: 1px solid var(--ink); padding-bottom: 4px; }
 </style>
