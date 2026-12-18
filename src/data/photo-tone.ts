@@ -22,8 +22,10 @@ const tones: Record<string, [number, number]> = {
   '/people/steven-bednar.jpg': [1.07, 0.89],
   '/people/taylor-kordsiemon.jpg': [1.08, 0.82],
   '/people/trent-ferrin.jpg': [1.08, 1.0],
-  '/people/trevor-lee.jpg': [0.9, 1.08],
-  '/people/trevor-lee-card.jpg': [0.9, 1.06],
+  // Dec. 18, 2026: new headshot is properly exposed, so no darkening.
+  // [1, 1] is neutral. Unlisted photos still use the grid default (1.08, 0.9).
+  '/people/trevor-lee.jpg': [1, 1],
+  '/people/trevor-lee-card.jpg': [1, 1],
   '/people/victoria-bindrup.jpg': [1.3, 0.78],
 };
 
