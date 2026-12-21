@@ -6,7 +6,7 @@ founder: true
 phone: 801-303-0039
 email: abradshaw@mc2b.com
 photo: /people/alan-bradshaw.jpg
-practiceAreas: [Appellate Law, Business Litigation, Insurance Coverage]
+practiceAreas: [Appellate, Business Litigation, Insurance Coverage]
 oldPath: /alan-bradshaw
 metaTitle: "Alan C. Bradshaw | Utah Insurance Coverage Attorney | MCBB"
 ---

@@ -11,6 +11,15 @@
 /utah-local-counsel         /practices/utah-local-counsel/         301
 /covid19                    /practices/                            301
 /search                     /                                      301
+/business-litigation-2      /practices/business-litigation/        301
+/nonprofit-organizations    /practices/                            301
+/home-brine                 /                                      301
+# ERISA is on Matt Church's bio for now (Matt, Dec. 21, 2026)
+/erisa-litigation           /people/matthew-church/                301
+# Old news posts
+/news/braun-jury-verdict    /news/                                 301
+/news/mcbb-newsletter-3rd-quarter-2022   /news/                    301
+/news/mcbb-newsletter-2nd-quarter-2022   /news/                    301
 # Bios moved under /people/
 /steven-bednar              /people/steven-bednar/                 301
 /victoria-a-bindrup         /people/victoria-bindrup/            301
@@ -33,5 +42,6 @@
 /people/austin-c-sabin/   /people/austin-sabin/   301
 /brent-manning              /people/brent-manning/                 301
 /candice-vogel              /people/candice-vogel/                 301
+/sara-blamires              /people/sara-blamires/                 301
 # Former lawyer page still in search results
 /carson-fuller              /people/                               301

@@ -5,7 +5,7 @@ title: Partner
 phone: 801-303-0030
 email: bgilmore@mc2b.com
 photo: /people/brett-gilmore.jpg
-practiceAreas: [Appellate Law, Bankruptcy, Business Litigation, Commercial Litigation, Labor & Employment]
+practiceAreas: [Appellate, Bankruptcy, Business Litigation, Labor & Employment]
 oldPath: /brett-gilmore
 metaTitle: "Brett C. Gilmore | Utah Commercial Litigation Attorney | MCBB"
 ---

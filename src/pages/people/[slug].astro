@@ -29,14 +29,22 @@ const bioRows = (intro.trim() ? secRow('<h2>Overview</h2>', intro) : '') + mainS
 const mine = practiceSlugsFor(person);
 const myPractices = practices.filter((p) => mine.includes(p.slug));
 const telHref = d.phone ? 'tel:+1' + d.phone.replace(/\D/g, '') : site.phoneHref;
+// Schools for structured data: each "- School\" line under the bio's "## Education" heading.
+const eduBlock = (person.body ?? '').split(/^## /m).find((b) => /^education/i.test(b)) ?? '';
+const schools = [...new Set([...eduBlock.matchAll(/^- (.+?)\\\s*$/gm)].map((m) => m[1].trim()))];
+const siteUrl = (Astro.site?.href ?? 'https://www.mc2b.com/').replace(/\/$/, '');
 const personSchema = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: d.name,
   jobTitle: d.title,
-  worksFor: { '@type': 'LegalService', name: site.name },
+  url: `${siteUrl}/people/${person.id}/`,
+  ...(d.photo ? { image: d.photo.startsWith('http') ? d.photo : `${siteUrl}${d.photo}` } : {}),
+  worksFor: { '@type': 'LegalService', name: site.name, url: `${siteUrl}/` },
   ...(d.email ? { email: d.email } : {}),
   ...(d.phone ? { telephone: d.phone } : {}),
+  ...(d.sameAs && d.sameAs.length ? { sameAs: d.sameAs } : {}),
+  ...(schools.length ? { alumniOf: schools.map((name) => ({ '@type': 'EducationalOrganization', name })) } : {}),
 };
 ---
 <Base title={d.name} metaTitle={d.metaTitle} description={d.metaDescription ?? `${d.name}, ${d.title.toLowerCase()} at ${site.name}. ${d.practiceAreas.join(', ')}.`}>

@@ -5,7 +5,7 @@ title: Partner
 phone: 801-303-0046
 email: tkordsiemon@mc2b.com
 photo: /people/taylor-kordsiemon.jpg
-practiceAreas: [Constitutional & Municipal Litigation, Commercial Litigation, Insurance Coverage, Appeals]
+practiceAreas: [Constitutional & Municipal Litigation, Business Litigation, Insurance Coverage, Appellate]
 oldPath: /taylor-kordsiemon
 metaTitle: "Taylor P. Kordsiemon | Utah Litigation & Appellate Attorney | MCBB"
 ---

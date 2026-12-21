@@ -6,7 +6,7 @@ founder: true
 phone: 801-303-0038
 email: bmanning@mc2b.com
 photo: /people/brent-manning.jpg
-practiceAreas: [Business Litigation, Intellectual Property & Technology, Class Actions, Antitrust & Trade]
+practiceAreas: [Business Litigation, Intellectual Property & Technology]
 oldPath: /brent-manning
 metaTitle: "Brent V. Manning | Utah Business Litigation Attorney | MCBB"
 ---

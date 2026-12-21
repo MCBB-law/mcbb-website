@@ -24,6 +24,7 @@ const people = defineCollection({
     draftNote: z.string().optional(),   // shown only in preview mode
     metaTitle: z.string().optional(),       // full browser-tab / search-result title, used as is
     metaDescription: z.string().optional(), // search-result description
+    sameAs: z.array(z.string()).optional(), // profile links for search engines (LinkedIn, Super Lawyers, etc.)
     // "Selected cases" on the bio: case name, court line, one-line result, and PDF links (files in public/cases/).
     cases: z.array(z.object({
       name: z.string(),

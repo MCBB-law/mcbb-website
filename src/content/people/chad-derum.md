@@ -5,7 +5,7 @@ title: Partner
 phone: 801-303-0047
 email: cderum@mc2b.com
 photo: /people/chad-derum.jpg
-practiceAreas: [Labor & Employment, Business Litigation, Appellate Law, Intellectual Property & Technology]
+practiceAreas: [Labor & Employment, Business Litigation, Appellate, Intellectual Property & Technology]
 oldPath: /chad-derum
 metaTitle: "Chad R. Derum | Utah Business Litigation Attorney | MCBB"
 ---

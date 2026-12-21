@@ -7,7 +7,7 @@ email: tlee@mc2b.com
 photo: /people/trevor-lee.jpg
 cardPhoto: /people/trevor-lee-card.jpg
 outsidePhotos: [/outside/trevor-lee-1.jpg, /outside/trevor-lee-2.jpg, /outside/trevor-lee-3.jpg, /outside/trevor-lee-4.jpg]
-practiceAreas: [Commercial Litigation, Appellate, Intellectual Property and Technology, Construction, Bankruptcy, Utah Local Counsel]
+practiceAreas: [Business Litigation, Appellate, Intellectual Property & Technology, Real Estate & Construction, Bankruptcy, Utah Local Counsel]
 oldPath: /trevor-lee
 metaTitle: "Trevor J. Lee | Utah Trial & Appellate Attorney | MCBB"
 metaDescription: "Trevor J. Lee is a partner at MCBB in Salt Lake City and a trial and appellate lawyer in commercial, IP, construction, and bankruptcy disputes."

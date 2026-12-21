@@ -5,7 +5,7 @@ title: Partner
 phone: 801-303-0037
 email: cvogel@mc2b.com
 photo: /people/candice-vogel.jpg
-practiceAreas: [Labor & Employment, Business Litigation, Employment Law Consulting & Counseling]
+practiceAreas: [Labor & Employment, Business Litigation]
 oldPath: /candice-vogel
 metaTitle: "Candice A. Vogel | Utah Employment Attorney | MCBB"
 ---

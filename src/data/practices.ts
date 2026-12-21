@@ -119,7 +119,7 @@ export const practices: Practice[] = [
     intro: [
       'Unlike many law firms who routinely represent insurance companies, MCBB’s insurance coverage representation is focused on MCBB’s clients: the insureds. MCBB assists its policyholder clients in maximizing available insurance, and reducing or eliminating loss to the client. MCBB has been successful in turning flat denials by insurers into substantial recoveries. MCBB has assisted businesses and individuals in obtaining tens of millions of dollars in “defense cost” payments reluctantly made by insurers to help defeat liability claims brought by third-party plaintiffs against MCBB’s clients.',
       'MCBB has successfully resolved insurance coverage under Commercial General Liability (“CGL”), Directors and Officers Liability (“D&O”), Professional Errors and Omissions Liability (“E&O”), Automobile, Umbrella, Excess, and a variety of other liability and first-party Property policies. MCBB has assisted its clients in obtaining insurance coverage for bodily injury, property damage, money damages from professional or director errors and omissions, construction defect liability, automobile liability, environmental liability, and many other liability and property claims.',
-      'MCBB has also successfully prosecuted claims against insurers related to the improper or “bad faith” handling of claims, including “first-party” and “third-party” claims. MCBB’s policyholder clients include large corporations, small businesses, and individuals. Representative clients MCBB has assisted in successfully obtaining insurance recoveries include Intermountain Health Care, Management & Training Corporation, Sinclair Oil, United States Specialty Sports Association, and the United Methodist Church.',
+      'MCBB has also successfully prosecuted claims against insurers related to the improper or “bad faith” handling of claims, including “first-party” and “third-party” claims. MCBB’s policyholder clients include large corporations, small businesses, and individuals.',
     ],
     sections: [],
   },
@@ -128,7 +128,6 @@ export const practices: Practice[] = [
     oldPaths: ['/property'],
     title: 'Intellectual Property & Technology',
     metaTitle: 'Intellectual Property Attorneys | Salt Lake City, Utah | MCBB',
-    shortTitle: 'Intellectual Property',
     figure: {
       src: '/images/patent-1424428.jpg',
       alt: 'Patent drawing of a V-type engine from U.S. Patent No. 1,424,428',

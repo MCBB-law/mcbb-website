@@ -5,7 +5,7 @@ title: Associate
 phone: 801-303-0040
 email: vbindrup@mc2b.com
 photo: /people/victoria-bindrup.jpg
-practiceAreas: [Business Litigation, Labor & Employment, Constitutional & Municipal Litigation, Construction Defect Litigation]
+practiceAreas: [Business Litigation, Labor & Employment, Constitutional & Municipal Litigation, Real Estate & Construction]
 oldPath: /victoria-a-bindrup
 metaTitle: "Victoria A. Bindrup | Utah Litigation Attorney | MCBB"
 metaDescription: "Victoria A. Bindrup is an associate at MCBB in Salt Lake City, practicing business litigation, employment law, and constitutional and municipal litigation."
