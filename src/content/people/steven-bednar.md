@@ -6,7 +6,7 @@ founder: true
 phone: 801-303-0035
 email: sbednar@mc2b.com
 photo: /people/steven-bednar.jpg
-practiceAreas: [Labor & Employment, Business Litigation]
+practiceAreas: [Labor & Employment, Business Litigation, Healthcare Law]
 oldPath: /steven-bednar
 metaTitle: "Steven C. Bednar | Utah Employment Attorney | MCBB"
 ---
