@@ -4,6 +4,9 @@ import { pageImages } from '../data/images';
 import Base from '../layouts/Base.astro';
 import { site } from '../data/site';
 import { getPeople } from '../data/people';
+// "Life outside the office" gallery is hidden until more lawyers send photos (Trevor, Dec. 21, 2026).
+// To bring it back, set SHOW_OUTSIDE to true. The section and its styles below are kept as is.
+const SHOW_OUTSIDE = false;
 const outside = (await getPeople()).flatMap((p) => (p.data.outsidePhotos ?? []).map((src) => ({ src, name: p.data.name })));
 ---
 <Base title="Careers" description="Work at MCBB: early responsibility, real trial experience, and a firm with few rules and high expectations.">
@@ -40,7 +43,7 @@ const outside = (await getPeople()).flatMap((p) => (p.data.outsidePhotos ?? []).
     </div>
   </section>
 
-  {outside.length > 0 && (
+  {SHOW_OUTSIDE && outside.length > 0 && (
     <section class="section life">
       <div class="wrap">
         <p class="eyebrow">Life outside the office</p>

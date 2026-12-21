@@ -63,3 +63,5 @@ To swap a photo, ask Claude, or replace the file in `public/images/` with a blac
 - Out-of-office photos: add `outsidePhotos:` to a bio's front matter (files in `public/outside/`). They show as a row under that bio and in the Careers gallery, in black and white with color on hover. Location data is stripped from the photos.
 - LeGrand R. Curtis added as Founding Partner, Emeritus (card only, no bio page, matching mc2b.com).
 - Kept as is by Trevor's decision: the logo and colors. Client list on About still needs the partners.
+
+- Careers: the “Life outside the office” gallery is hidden (Dec. 21, 2026) until more lawyers send out-of-office photos, so it isn’t just Trevor. Turn it back on by setting `SHOW_OUTSIDE = true` in `src/pages/careers.astro`. Photos stay in `public/outside/` and in each bio’s `outsidePhotos`; Trevor’s bio still shows his.
