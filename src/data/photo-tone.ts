@@ -4,7 +4,7 @@
 // Photos not listed use the default (1.08, 0.9). Color on hover is unaffected.
 // Bio pages show the photo in full color (Dec. 17, 2026).
 const tones: Record<string, [number, number]> = {
-  '/people/alan-bradshaw.jpg': [1.16, 0.8],
+  '/people/alan-bradshaw.jpg': [1, 1], // Dec. 21, 2026: new 2026 headshot, properly exposed
   '/people/austin-sabin.jpg': [1.11, 0.91],
   '/people/brent-manning.jpg': [1.22, 0.78],
   '/people/brett-gilmore.jpg': [1.11, 0.83],
@@ -21,7 +21,7 @@ const tones: Record<string, [number, number]> = {
   '/people/sara-blamires.jpg': [1.18, 0.86],
   '/people/steven-bednar.jpg': [1.07, 0.89],
   '/people/taylor-kordsiemon.jpg': [1.08, 0.82],
-  '/people/trent-ferrin.jpg': [1.08, 1.0],
+  '/people/trent-ferrin.jpg': [1, 1], // Dec. 21, 2026: new 2026 headshot, properly exposed
   // Dec. 18, 2026: new headshot is properly exposed, so no darkening.
   // [1, 1] is neutral. Unlisted photos still use the grid default (1.08, 0.9).
   '/people/trevor-lee.jpg': [1, 1],
