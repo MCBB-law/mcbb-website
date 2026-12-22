@@ -65,3 +65,9 @@ To swap a photo, ask Claude, or replace the file in `public/images/` with a blac
 - Kept as is by Trevor's decision: the logo and colors. Client list on About still needs the partners.
 
 - Careers: the “Life outside the office” gallery is hidden (Dec. 21, 2026) until more lawyers send out-of-office photos, so it isn’t just Trevor. Turn it back on by setting `SHOW_OUTSIDE = true` in `src/pages/careers.astro`. Photos stay in `public/outside/` and in each bio’s `outsidePhotos`; Trevor’s bio still shows his.
+
+## Bio practice tags (standing rule, Trevor, Dec. 21, 2026)
+
+- A lawyer's bio may list practice areas that aren't one of the firm's nine practices (for example Healthcare Law, ERISA Litigation, Tax Law and Litigation). Tags that match one of the nine names link to that practice page; any other tag shows as plain text.
+- Use the official practice name for tags that mean the same thing (Business Litigation, not Commercial Litigation; Appellate, not Appeals).
+- If an extra area grows big enough, the firm may add it as a practice page later. Until then, don't add practice pages for it.
