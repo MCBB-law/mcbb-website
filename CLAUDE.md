@@ -29,7 +29,9 @@ Astro (static site). No database; all content is in files.
 | Practice pages (all 8) | `src/data/practices.ts` |
 | Bio practice tags outside the nine practices | allowed; they show as plain text (see “Bio practice tags” in `CONTENT-NOTES.md`) |
 | Which lawyers appear on a practice page | the `match` pattern for that practice in `src/data/practices.ts`, compared with each bio's `practiceAreas` |
-| News items | `src/pages/news.astro` (newest first) |
+| News items | `src/data/news.ts` (newest first; each item gets its own page at `/news/<slug>/`) |
+| Picture shown when a page is shared | `public/images/share.jpg` |
+| Google Analytics ID (loads only after launch) | `analyticsId` in `src/data/site.ts` |
 | Home, About, Careers, Contact, Disclaimer | `src/pages/*.astro` |
 | Address, phone, email, menu | `src/data/site.ts` |
 | Page photos | `public/images/`; which photo goes on which page is in `src/data/images.ts` |

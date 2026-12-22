@@ -9,7 +9,7 @@ Draft rebuild of www.mc2b.com, made with [Astro](https://astro.build) and meant 
 | Address, phone, email, menu | `src/data/site.ts` |
 | Practice pages | `src/data/practices.ts` |
 | Attorney bios | One Markdown file per lawyer in `src/content/people/` (headshots go in `public/people/`) |
-| News items | `src/pages/news.astro` |
+| News items | `src/data/news.ts` |
 | Home, About, Careers, Contact | `src/pages/*.astro` |
 | Colors and fonts | `src/styles/global.css` |
 | Page photos | `public/images/` (which photo goes where: `src/data/images.ts`) |
@@ -40,6 +40,7 @@ Quick alternative with no GitHub: run `npm run build`, then drag the `dist` fold
 - [ ] Add current news or hide the News page
 - [ ] Set `PREVIEW = false` in `src/data/site.ts`
 - [ ] Remove the `X-Robots-Tag` block from `netlify.toml` and restore `public/robots.txt`
+- [ ] Check that Google Analytics is counting visits (it turns on by itself when `PREVIEW = false`)
 - [ ] In Netlify, turn on email notifications for the contact form
 - [ ] Add mc2b.com as a custom domain in Netlify, update DNS, confirm HTTPS
 - [ ] Keep Squarespace running until the new site is confirmed live, then cancel

@@ -22,6 +22,10 @@ export const site = {
   fax: '801.364.5678',
   email: 'info@mc2b.com',
   linkedin: 'https://www.linkedin.com/company/manning-curtis-bradshaw-bednar-pllc/',
+  // Google Analytics ID, the same one mc2b.com uses on Squarespace, so visitor history carries over.
+  // It loads only when PREVIEW is false.
+  analyticsId: 'G-TP5DXJK24J',
+  previewUrl: 'https://mcbb-preview.netlify.app',
   mapUrl:
     'https://www.google.com/maps/search/?api=1&query=201+South+Main+Street+Suite+750+Salt+Lake+City+UT+84111',
 };

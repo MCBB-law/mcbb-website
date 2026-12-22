@@ -10,7 +10,7 @@ outsidePhotos: [/outside/trevor-lee-1.jpg, /outside/trevor-lee-2.jpg, /outside/t
 practiceAreas: [Business Litigation, Appellate, Intellectual Property & Technology, Real Estate & Construction, Bankruptcy, Utah Local Counsel]
 oldPath: /trevor-lee
 metaTitle: "Trevor J. Lee | Utah Trial & Appellate Attorney | MCBB"
-metaDescription: "Trevor J. Lee is a partner at MCBB in Salt Lake City and a trial and appellate lawyer in commercial, IP, construction, and bankruptcy disputes."
+metaDescription: "Trevor J. Lee, a partner at MCBB, is a trial and appellate lawyer for commercial, IP, construction, and bankruptcy disputes in Salt Lake City and Park City."
 cases:
   - name: "Perez v. Barrick Goldstrike Mines, Inc."
     court: "District of Nevada · Ninth Circuit, 2024"
@@ -42,7 +42,7 @@ cases:
     links: [{ label: "Opinion", href: "/cases/kane-county-v-us-10th-cir-2019.pdf" }]
 ---
 
-Trevor J. Lee is a partner at Manning Curtis Bradshaw & Bednar. Trevor is a trial and appellate litigator and a registered patent attorney with a degree in electrical engineering, and has experience in a wide range of industries, including construction, biotech, public lands, computer science, life sciences, pharmaceuticals, financial services, and consumer products, among others. Trevor’s clients range from Fortune 500 companies, to small businesses and nonprofits, to closely held businesses and individuals.
+Trevor J. Lee is a partner at Manning Curtis Bradshaw & Bednar. Trevor is a trial and appellate litigator and a registered patent attorney with a degree in electrical engineering, and has experience in a wide range of industries, including construction, biotech, public lands, computer science, life sciences, pharmaceuticals, financial services, and consumer products, among others. He represents clients in Salt Lake City, Park City, and across Utah. Trevor’s clients range from Fortune 500 companies, to small businesses and nonprofits, to closely held businesses and individuals.
 
 Trevor’s work involves complex commercial and intellectual property disputes, including patent, copyright, trademark, trade secret, contract, property, partnership, and business disputes. Trevor has also represented entities and individuals in bankruptcy proceedings, including debtors, creditors, and trustees. Trevor regularly represents general contractors, owners, design professionals, and subcontractors in design and construction disputes. He has also represented clients in land use, tort, employment, election, administrative, and constitutional disputes. Trevor maintains a regular appellate practice, and is a Utah Appellate Roster Attorney and a Tenth Circuit Appellate CJA Panel Attorney. Trevor has briefed and argued cases in state and federal appellate courts across the country, including the Seventh Circuit Court of Appeals, the Ninth Circuit Court of Appeals, the Tenth Circuit Court of Appeals, the Utah Court of Appeals, and the Utah Supreme Court.
 

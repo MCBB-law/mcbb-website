@@ -155,6 +155,7 @@ export const practices: Practice[] = [
     oldPaths: ['/real-estate-construction'],
     title: 'Real Estate & Construction',
     metaTitle: 'Real Estate & Construction Attorneys | Salt Lake City, Utah | MCBB',
+    metaDescription: 'Construction, lien, bond, title, lease, and land-use disputes in Salt Lake City, Park City, and across Utah, for owners, builders, contractors, and lenders.',
     summary: 'Construction, lien, bond, title, lease, and land-use disputes for owners, developers, builders, contractors, and lenders.',
     email: 'realestateandconstruction@mc2b.com',
     contact: 'To speak with a lawyer in this practice, contact Trevor Lee at tlee@mc2b.com or call 801.363.5678.',
@@ -174,6 +175,7 @@ export const practices: Practice[] = [
     ],
     outro: [
       'In the course of our representation of these clients, we have successfully litigated a variety of real estate and construction matters including boundary-by-acquiescence, adverse possession, quiet title, partition of tenancy in common claims, performance bond disputes, and defense and prosecution of mechanics’ liens. We also advise clients in the areas of takings, land use matters, administrative planning and zoning disputes, and other real estate claims involving local, state or federal authorities.',
+      'We handle real estate and construction matters in Salt Lake City, Park City, and throughout Utah.',
     ],
   },
   {
