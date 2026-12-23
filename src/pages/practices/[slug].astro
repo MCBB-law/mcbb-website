@@ -114,7 +114,8 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
               {s.heading && <h2 id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}>{s.heading}</h2>}
               {s.body?.map((para) => <p set:html={inline(para)} />)}
               {s.terms && <dl class="terms">{s.terms.map((t) => <div><dt>{t.term}</dt><dd set:html={inline(t.text)} /></div>)}</dl>}
-              {s.list && <ul class="cols">{s.list.map((li) => <li set:html={inline(li)} />)}</ul>}
+              {s.list && <ul class={s.wideList ? 'cols wide' : 'cols'}>{s.list.map((li) => <li set:html={inline(li)} />)}</ul>}
+              {s.after?.map((para) => <p set:html={inline(para)} />)}
             </>
           ))}
           {practice.outro?.map((para) => <p set:html={inline(para)} />)}
@@ -149,7 +150,8 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
             {s.heading && <h2 id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}>{s.heading}</h2>}
             {s.body?.map((para) => <p set:html={inline(para)} />)}
             {s.terms && <dl class="terms">{s.terms.map((t) => <div><dt>{t.term}</dt><dd set:html={inline(t.text)} /></div>)}</dl>}
-            {s.list && <ul class="cols">{s.list.map((li) => <li set:html={inline(li)} />)}</ul>}
+            {s.list && <ul class={s.wideList ? 'cols wide' : 'cols'}>{s.list.map((li) => <li set:html={inline(li)} />)}</ul>}
+            {s.after?.map((para) => <p set:html={inline(para)} />)}
           </>
         ))}
         {practice.outro?.map((para) => <p set:html={inline(para)} />)}
@@ -246,6 +248,7 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
   .cols li::before { content: ''; position: absolute; left: 0; top: .8em; width: 10px; height: 1px; background: var(--clay); }
   .cols { padding-left: 0 !important; }
   .cols { columns: 2 260px; column-gap: 32px; }
+  .cols.wide { columns: auto; }
   .cols li { break-inside: avoid; }
   .intro-sec { padding-bottom: clamp(40px, 5vw, 64px); }
   .team-band .team-grid { margin-top: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 32px 24px; }

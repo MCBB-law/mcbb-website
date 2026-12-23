@@ -1,7 +1,7 @@
 // Practice-area pages. Text is copied from mc2b.com (Sept. 2026) unless a `draft` note says otherwise.
 // `match` decides which lawyers appear on the page, based on the practice areas listed in their bios.
 
-export type Section = { heading: string; body?: string[]; list?: string[]; terms?: { term: string; text: string }[] };
+export type Section = { heading: string; body?: string[]; list?: string[]; terms?: { term: string; text: string }[]; after?: string[]; wideList?: boolean }; // `after` prints below the list; `wideList` keeps long bullets in one column
 export type Practice = {
   slug: string;
   oldPaths: string[];
@@ -91,7 +91,7 @@ export const practices: Practice[] = [
       { heading: 'Handbooks, company policies, and compliance', body: ['MCBB works with employers of all sizes in drafting, implementing, reviewing and improving company policies, manuals, and handbooks. We also assist companies in conducting compliance audits to ensure that company policies meet the latest federal and state employment laws and regulations. Our services range from review of particular policies to creation of a comprehensive policy handbook or system that is tailored to the unique needs of your company and employees.'] },
       { heading: 'HR and management training', body: ['MCBB provides employment law counseling, training and consultation to some of the Intermountain region’s most noteworthy employers. Our firm has an extensive library of seminar training materials focused on delivering practical information to HR managers, in-house legal counsel and supervisors in dealing with employment-related issues. Training topics cover virtually every area of the employer/employee relationship and are practically designed to help HR personnel and in-house counsel understand the law and manage the most difficult and heavily-regulated areas of employment law. MCBB’s attorneys keep abreast of the latest developments in labor and employment law, and they are regularly called upon to present to HR managers and other attorneys on these legal developments.'] },
       { heading: 'Executive agreements and matters', body: ['MCBB advises companies, officers and directors in a wide range of executive matters, including employment agreements, compensation and benefits agreements, and termination agreements. We have experience in drafting, reviewing, negotiating and litigating all types of agreements with company executives.'] },
-      { heading: 'Employee benefits and ERISA', body: ['MCBB assists employers in connection with employee-benefit compliance matters such as the FMLA, COBRA and ERISA. MCBB has an outstanding litigation record in defending employers in disputes related to such matters.'] },
+      { heading: 'Employee benefits and ERISA', body: ['MCBB assists employers in connection with employee-benefit compliance matters such as the FMLA, COBRA and [ERISA](/practices/erisa-litigation/). MCBB has an outstanding litigation record in defending employers in disputes related to such matters.'] },
       {
         heading: 'Consulting and counseling on all areas of federal and state employment law',
         body: ['In addition to the areas described above, MCBB’s labor and employment expertise and capabilities include:'],
@@ -108,20 +108,108 @@ export const practices: Practice[] = [
     ],
   },
   {
+    slug: 'erisa-litigation',
+    oldPaths: ['/erisa-litigation'],
+    title: 'ERISA Litigation',
+    metaTitle: 'Utah ERISA Defense Attorneys | Benefit Denial Litigation | MCBB',
+    metaDescription: 'MCBB defends plans, administrators, and insurers in District of Utah ERISA benefit denial suits, including residential treatment and Parity Act claims.',
+    summary: 'Defending plans, administrators, insurers, and fiduciaries in ERISA benefit denial suits in the District of Utah.',
+    contact: 'To speak with a lawyer in this practice, contact Matt Church at mchurch@mc2b.com or call 801.303.0045.',
+    match: /erisa/i,
+    intro: [
+      'The United States District Court for the District of Utah hears a large share of the nation’s ERISA litigation over denied residential treatment and behavioral health benefits. The reason is geographic. Utah has one of the largest concentrations of residential treatment centers, wilderness therapy programs, and adolescent behavioral health facilities in the country. Claims over treatment at those facilities are often filed here, wherever the plan, the employer, or the participant is located.',
+      'MCBB defends the plan side of those cases. We represent plan sponsors, plan administrators, third-party administrators, insurers, and fiduciaries in benefit denial actions under 29 U.S.C. § 1132(a)(1)(B) and in related fiduciary and parity claims.',
+    ],
+    sections: [
+      {
+        heading: 'Medical necessity and the administrative record',
+        body: [
+          'Most benefit cases are decided on the administrative record. We defend medical necessity determinations and plan-defined level-of-care criteria, and we litigate the scope of the record and the standard of review, including discretionary clauses and the state statutes that void them. We also address the effect of external and independent medical review on later plan decisions.',
+        ],
+      },
+      {
+        heading: 'What a denial letter has to say',
+        body: [
+          'Tenth Circuit law puts the denial letter at the center of these cases. In *D.K. v. United Behavioral Health*, 67 F.4th 1224 (10th Cir. 2023), the court held that an administrator need not defer to a treating provider’s opinion but must address it, and that the explanation has to appear in the denial letters themselves. In *E.W. v. Health Net Life Insurance Co.*, 86 F.4th 1265 (10th Cir. 2023), the court distinguished *D.K.* and upheld a denial where the letters identified the criteria the administrator applied and explained that the patient did not meet them. We defend denials under both decisions.',
+        ],
+      },
+      {
+        heading: 'Parity Act claims',
+        body: [
+          'Many complaints pair a benefits claim with a claim under the Mental Health Parity and Addiction Equity Act. In *E.W.*, the Tenth Circuit applied a four-part test for pleading one. The plaintiff must plausibly allege that the plan is subject to the Act, identify a specific limit on mental health or substance use benefits, identify comparable medical or surgical care the plan covers, and plausibly allege a disparity between the two. We defend these claims at the pleading stage, in discovery, and on summary judgment.',
+        ],
+      },
+      {
+        heading: 'Other issues in these cases',
+        list: [
+          'Fiduciary status and delegation among sponsors, insurers, and administrators',
+          'Exhaustion of plan and state regulatory remedies',
+          'Successive plan years and the allocation of exposure among co-defendants',
+          'Preemption, standing, and proper-party challenges',
+        ],
+      },
+      {
+        heading: 'Lead counsel or Utah counsel',
+        body: [
+          'Most of these cases involve a plan or employer outside Utah, and often national benefits counsel who handle the client’s ERISA work elsewhere. We work in both roles: as lead defense counsel, and as [Utah trial and local counsel](/practices/utah-local-counsel/) supporting an out-of-state firm. We know the District of Utah, the judges who hear these cases, and the plaintiffs’ lawyers who file them.',
+          'To talk about an ERISA matter, contact Matt Church at [mchurch@mc2b.com](mailto:mchurch@mc2b.com) or 801.303.0045.',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'insurance-coverage',
     oldPaths: ['/insurance-coverage'],
     title: 'Insurance Coverage',
-    metaTitle: 'Insurance Coverage Attorneys | Salt Lake City, Utah | MCBB',
+    metaTitle: 'Utah Insurance Coverage Attorneys for Policyholders | MCBB',
+    metaDescription: 'MCBB represents Utah policyholders, not insurers, in denied claims, defense-cost disputes, late-notice fights, and insurance bad faith cases.',
     summary: 'Representing policyholders, not insurers, to recover the defense and indemnity their policies promise.',
     email: 'insurancecoverage@mc2b.com',
     contact: 'To speak with a lawyer in this practice, contact Alan Bradshaw at abradshaw@mc2b.com or call 801.363.5678.',
     match: /insurance coverage/i,
     intro: [
-      'Unlike many law firms who routinely represent insurance companies, MCBB’s insurance coverage representation is focused on MCBB’s clients: the insureds. MCBB assists its policyholder clients in maximizing available insurance, and reducing or eliminating loss to the client. MCBB has been successful in turning flat denials by insurers into substantial recoveries. MCBB has assisted businesses and individuals in obtaining tens of millions of dollars in “defense cost” payments reluctantly made by insurers to help defeat liability claims brought by third-party plaintiffs against MCBB’s clients.',
-      'MCBB has successfully resolved insurance coverage under Commercial General Liability (“CGL”), Directors and Officers Liability (“D&O”), Professional Errors and Omissions Liability (“E&O”), Automobile, Umbrella, Excess, and a variety of other liability and first-party Property policies. MCBB has assisted its clients in obtaining insurance coverage for bodily injury, property damage, money damages from professional or director errors and omissions, construction defect liability, automobile liability, environmental liability, and many other liability and property claims.',
-      'MCBB has also successfully prosecuted claims against insurers related to the improper or “bad faith” handling of claims, including “first-party” and “third-party” claims. MCBB’s policyholder clients include large corporations, small businesses, and individuals.',
+      'MCBB represents policyholders. Many firms that handle insurance coverage work for insurance companies. In coverage disputes, we work for the insureds: large corporations, small businesses, and individuals. We have turned flat denials into substantial recoveries, and we have helped clients obtain tens of millions of dollars in defense costs from insurers that were reluctant to pay them.',
     ],
-    sections: [],
+    sections: [
+      {
+        heading: 'Getting the insurer to defend',
+        body: [
+          'For many businesses, the most valuable part of a liability policy is the insurer’s promise to pay for a defense. When a client is sued, we compare the complaint with every policy that might apply, give notice, and press the insurer to pay defense costs from the start. If the insurer defends under a reservation of rights, we explain what that means and protect the client’s position on coverage while the lawsuit goes on.',
+        ],
+      },
+      {
+        heading: 'Denied claims and late notice',
+        body: [
+          'A denial letter is the insurer’s position, and it can be wrong. Late notice is a good example. Under Utah law, late notice generally does not bar coverage unless the insurer shows it was prejudiced by the delay, although some claims-made policies are treated differently. In October 2026, the Tenth Circuit applied that rule and reversed a summary judgment against our client Geneva Rock Products on two employment claims. The case went back to the district court to decide prejudice. ([Read more in News.](/news/geneva-rock-tenth-circuit-insurance-coverage/))',
+        ],
+      },
+      {
+        heading: 'Bad faith',
+        body: [
+          'We have prosecuted claims against insurers for the improper handling of claims, both first-party claims (the policyholder’s own loss) and third-party claims (a lawsuit against the policyholder).',
+        ],
+      },
+      {
+        heading: 'Policies we work with',
+        list: [
+          'Commercial general liability (CGL)',
+          'Directors and officers liability (D&O)',
+          'Professional errors and omissions (E&O)',
+          'First-party property',
+          'Automobile, umbrella, and excess',
+        ],
+        after: [
+          'We have obtained coverage for bodily injury, property damage, director and professional errors, environmental liability, and [construction defect](/practices/real-estate-construction/#construction-defects) claims.',
+          'Employer health and disability plans usually follow different rules under federal law, and in those cases we defend the plan side. See [ERISA Litigation](/practices/erisa-litigation/).',
+        ],
+      },
+      {
+        heading: 'If you have a claim',
+        body: [
+          'Give notice in writing to every insurer whose policy might apply, including excess carriers, as soon as you learn of a claim or a loss. Keep the denial or reservation-of-rights letter and the complete policy, with all endorsements. Before you settle or pay anything, check whether the policy requires the insurer’s consent. Then call us. These steps are easier to get right early.',
+        ],
+      },
+    ],
   },
   {
     slug: 'intellectual-property',
@@ -154,28 +242,65 @@ export const practices: Practice[] = [
     slug: 'real-estate-construction',
     oldPaths: ['/real-estate-construction'],
     title: 'Real Estate & Construction',
-    metaTitle: 'Real Estate & Construction Attorneys | Salt Lake City, Utah | MCBB',
+    metaTitle: 'Construction & Real Estate Attorneys | Salt Lake City, Utah | MCBB',
     metaDescription: 'Construction, lien, bond, title, lease, and land-use disputes in Salt Lake City, Park City, and across Utah, for owners, builders, contractors, and lenders.',
     summary: 'Construction, lien, bond, title, lease, and land-use disputes for owners, developers, builders, contractors, and lenders in Salt Lake City, Park City, and across Utah.',
     email: 'realestateandconstruction@mc2b.com',
     contact: 'To speak with a lawyer in this practice, contact Trevor Lee at tlee@mc2b.com or call 801.363.5678.',
     match: /construction|real estate/i,
     intro: [
-      'MCBB represents property owners, developers, builders, construction contractors and creditors in all areas pertaining to real estate, including the following:',
+      'MCBB represents owners, developers, general contractors, subcontractors, design professionals, and lenders in construction and real estate disputes in Salt Lake City, Park City, and throughout Utah. Our lawyers are trial lawyers. We prepare these cases for a judge, jury, or arbitrator from the first demand letter, and we handle the appeal if there is one.',
     ],
     sections: [
       {
-        heading: '',
-        list: [
-          'Purchase and sale of commercial real estate', 'Construction disputes', 'Encumbrances',
-          'Lease negotiation, including commercial lease litigation', 'Title disputes', 'Environmental issues',
-          'Surety bond claims', 'Foreclosure of security interests', 'Disputes arising out of public and private construction projects',
+        heading: 'Construction contract disputes',
+        body: [
+          'Most construction cases start with money or time: an unpaid pay application, a disputed change order, a delay nobody will own, a termination. We represent parties at every level of a project, public and private, in claims for nonpayment, delay, defective work, wrongful termination, and breach of contract. We also review contracts and advise clients during a project, when a problem is still cheap to fix.',
         ],
       },
-    ],
-    outro: [
-      'In the course of our representation of these clients, we have successfully litigated a variety of real estate and construction matters including boundary-by-acquiescence, adverse possession, quiet title, partition of tenancy in common claims, performance bond disputes, and defense and prosecution of mechanics’ liens. We also advise clients in the areas of takings, land use matters, administrative planning and zoning disputes, and other real estate claims involving local, state or federal authorities.',
-      'We handle real estate and construction matters in Salt Lake City, Park City, and throughout Utah.',
+      {
+        heading: 'Construction liens',
+        body: [
+          'A Utah construction lien can be lost by missing one date. A claimant generally must file a preliminary notice with the State Construction Registry within 20 days after starting work. (A late notice protects only later work.) A notice of construction lien must generally be recorded within 180 days after final completion of the original contract, or within 90 days after a notice of completion is filed, if that is earlier. A lawsuit to enforce the lien must generally be filed within 180 days after the lien notice. If it isn’t, the lien is void.',
+          'We file and enforce liens for contractors and suppliers, and we challenge defective or overstated liens for owners and lenders.',
+        ],
+      },
+      {
+        heading: 'Bond claims',
+        body: [
+          'Construction liens are not available on government projects. A subcontractor or supplier who hasn’t been paid usually looks to the payment bond instead, and a suit on a public payment bond must generally be filed within one year after the claimant last furnished labor or materials. We handle payment and performance bond claims on public and private projects.',
+        ],
+      },
+      {
+        heading: 'Construction defects',
+        body: [
+          'Defect cases turn on experts, contract terms, and time limits. In Utah, a contract or warranty claim over an improvement to real property must generally be filed within six years after completion, unless the contract sets a different period. Other claims generally must be filed within two years after the problem was or should have been discovered, with an outside limit that is usually nine years. We represent owners with defect claims and the contractors and design professionals defending them. When insurance may cover the loss, we work with the firm’s [insurance coverage lawyers](/practices/insurance-coverage/).',
+        ],
+      },
+      {
+        heading: 'Real estate and title disputes',
+        body: [
+          'We have litigated boundary by acquiescence, adverse possession, quiet title, and partition claims, along with disputes over encumbrances, foreclosures, and purchase contracts. We also handle commercial leases, from negotiation through litigation.',
+        ],
+      },
+      {
+        heading: 'Land use and zoning',
+        body: [
+          'We advise and represent clients in takings, planning, and zoning disputes and other real estate claims involving local, state, or federal authorities.',
+        ],
+      },
+      {
+        heading: 'When a project ends up in bankruptcy',
+        body: [
+          'An owner’s or contractor’s bankruptcy changes the rules for liens, payments, and pending lawsuits. Our [bankruptcy lawyers](/practices/bankruptcy-restructuring/) handle construction and lien disputes in the bankruptcy court, so a client can keep the same team.',
+        ],
+      },
+      {
+        heading: 'Attorney fees on appeal',
+        body: [
+          'In *Maxwell Masonry v. North Ridge Construction*, 2022 UT App 109, Trevor Lee represented the general contractor before he joined MCBB. The Utah Court of Appeals reversed a ruling that neither side had prevailed, held that the general contractor was the prevailing party, and awarded its attorney fees at trial and on appeal.',
+        ],
+      },
     ],
   },
   {
@@ -232,17 +357,56 @@ export const practices: Practice[] = [
     slug: 'appellate',
     oldPaths: ['/apellate-law', '/appellate-law'],
     title: 'Appellate',
-    metaTitle: 'Appellate Attorneys | Salt Lake City, Utah | MCBB',
+    metaTitle: 'Utah Appellate Attorneys | Tenth Circuit & Utah Appeals | MCBB',
+    metaDescription: 'Appeals in the Utah Supreme Court, the Utah Court of Appeals, and the Tenth Circuit, including cases tried by other counsel.',
     summary: 'Appeals in the Tenth Circuit, other federal courts of appeals, and the Utah appellate courts, including cases tried by other counsel.',
     email: 'appeals@mc2b.com',
     contact: 'To speak with a lawyer in this practice, contact Matt Church at mchurch@mc2b.com, Trevor Lee at tlee@mc2b.com, or Kendra Brown at kbrown@mc2b.com, or call 801.363.5678.',
     match: /appell|appeals/i,
     intro: [
-      'MCBB’s appellate practice includes extensive experience in appeals of all types, including in federal appellate courts, state appellate courts, and administrative appeals. MCBB’s appellate lawyers appear frequently before the Tenth Circuit, as well as various other federal courts of appeals, and we have successfully argued numerous appeals before the Utah Court of Appeals and the Utah Supreme Court.',
-      'Our clients in these appeals range from large publicly traded corporations to technology startups to individuals. MCBB is well-equipped to represent clients on appeal in cases we have handled in lower courts. In addition, we are prepared to handle appeals where clients have been represented by other counsel in lower courts.',
-      'MCBB is fortunate to have several attorneys who previously served as law clerks to appellate courts, including at the Utah Court of Appeals, the Utah Supreme Court, and federal circuit courts. MCBB’s experience and skill in appellate practice uniquely position the firm to successfully handle appeals of all types.',
+      'MCBB’s appellate lawyers appear regularly before the Utah Supreme Court, the Utah Court of Appeals, and the Tenth Circuit, and have handled appeals in other federal circuits. Our clients range from publicly traded companies to technology startups to individuals. We take appeals in cases we tried and in cases tried by other counsel.',
+      'Several of our lawyers clerked for appellate judges before joining the firm, including at the Utah Supreme Court, the Utah Court of Appeals, and the Ninth Circuit.',
     ],
-    sections: [],
+    sections: [
+      {
+        heading: 'Utah state appeals',
+        body: [
+          'In most Utah civil cases, a notice of appeal is due within 30 days after the judgment is entered. Some cases have shorter deadlines, and certain post-judgment motions extend the time. A party who wants review of an order before the case is over must generally ask permission within 21 days after the order is entered. We handle appeals as of right, petitions for interlocutory review, petitions for certiorari, and administrative appeals.',
+        ],
+      },
+      {
+        heading: 'Federal appeals',
+        body: [
+          'In a federal civil case, a notice of appeal is generally due within 30 days after judgment, or 60 days when the United States is a party. We appear in the Tenth Circuit and other federal courts of appeals, including appeals from the [bankruptcy court](/practices/bankruptcy-restructuring/) and [patent and other intellectual property](/practices/intellectual-property/) cases in the Federal Circuit.',
+        ],
+      },
+      {
+        heading: 'Taking over from trial counsel',
+        body: [
+          'A new set of eyes helps on appeal. We review the record, tell the client candidly which issues are worth raising, and work with trial counsel, who knows the case best. We can also be involved before judgment to help preserve issues, prepare jury instructions, and brief post-trial motions.',
+        ],
+      },
+      {
+        heading: 'Defending a judgment',
+        body: [
+          'Winning at trial is only useful if the judgment holds. We represent parties defending judgments on appeal, including the $37 million verdict we won against Medtronic for the inventor of a spine-surgery device.',
+        ],
+      },
+      {
+        heading: 'Selected appeals',
+        body: [
+          'Some of these were handled before the lawyer joined MCBB.',
+        ],
+        list: [
+          '*Geneva Rock Products, Inc. v. QBE Insurance Corp.* (10th Cir. 2026) (unpublished): reversed summary judgment for an insurer that had denied coverage because of late notice.',
+          '*State v. Blackwing*, 2025 UT 60: affirmed the exclusion of a prior conviction under rule 403.',
+          '*Kane County v. United States* (10th Cir. 2024) (published): reversed the denial of conservation groups’ motion to intervene on the scope of road claims.',
+          '*Perez v. Barrick Goldstrike Mines, Inc.* (9th Cir. 2024) (published): affirmed a defense jury verdict for the employer in a family-leave case.',
+          '*Maxwell Masonry v. North Ridge Construction*, 2022 UT App 109: reversed and awarded the general contractor its attorney fees at trial and on appeal.',
+        ],
+        wideList: true,
+      },
+    ],
   },
   {
     slug: 'utah-local-counsel',

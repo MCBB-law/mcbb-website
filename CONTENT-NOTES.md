@@ -68,6 +68,12 @@ To swap a photo, ask Claude, or replace the file in `public/images/` with a blac
 
 ## Bio practice tags (standing rule, Trevor, Dec. 21, 2026)
 
-- A lawyer's bio may list practice areas that aren't one of the firm's nine practices (for example Healthcare Law, ERISA Litigation, Tax Law and Litigation). Tags that match one of the nine names link to that practice page; any other tag shows as plain text.
+- A lawyer's bio may list practice areas that aren't one of the firm's ten practices (for example Healthcare Law, Tax Law and Litigation). Tags that match one of the ten names link to that practice page; any other tag shows as plain text.
 - Use the official practice name for tags that mean the same thing (Business Litigation, not Commercial Litigation; Appellate, not Appeals).
 - If an extra area grows big enough, the firm may add it as a practice page later. Until then, don't add practice pages for it.
+
+## Practice pages rewritten (Trevor, Dec. 22, 2026)
+
+- Real Estate & Construction, Appellate, and Insurance Coverage have new text from “2026-12-21 - Practice Page Drafts.docx” (OneDrive, MCBB Website/Copy).
+- ERISA Litigation is its own page (`/practices/erisa-litigation/`), linked from Labor & Employment and Insurance Coverage. Matt Church is deciding whether to keep it. If he doesn’t: delete it from `practices.ts` and `images.ts`, remove those two links, and point `/erisa-litigation` in `public/_redirects` back to his bio.
+- The filing deadlines on the Real Estate & Construction and Appellate pages need a check whenever the rules or statutes change.

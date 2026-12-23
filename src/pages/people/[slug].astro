@@ -26,8 +26,8 @@ const mainSections = sections.filter((x) => !SIDE.test(x.title));
 // Layout X (Dec. 15, 2026): each section gets a small heading above its text, with a thin rule between sections.
 const secRow = (head: string, body: string) => `<section class="sec">${head}<div class="sec-body">${body}</div></section>`;
 const bioRows = (intro.trim() ? secRow('<h2>Overview</h2>', intro) : '') + mainSections.map((x) => { const m = x.html.match(/^(<h2[^>]*>[\s\S]*?<\/h2>)([\s\S]*)$/); return m ? secRow(m[1], m[2]) : x.html; }).join('');
-// Bio tags: a tag that is one of the firm's nine practice names links to that practice page.
-// Any other tag (a lawyer's own specialty, e.g. Healthcare Law or ERISA Litigation) shows as plain text (Trevor, Dec. 21, 2026).
+// Bio tags: a tag that is one of the firm's ten practice names links to that practice page.
+// Any other tag (a lawyer's own specialty, e.g. Healthcare Law) shows as plain text (Trevor, Dec. 21, 2026).
 const mine = practiceSlugsFor(person);
 const myPractices = practices.filter((p) => mine.includes(p.slug));
 const telHref = d.phone ? 'tel:+1' + d.phone.replace(/\D/g, '') : site.phoneHref;
