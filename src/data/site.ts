@@ -2,7 +2,7 @@
 
 // While true, every page gets <meta name="robots" content="noindex"> and a
 // small "Preview" ribbon. Set to false on launch day.
-export const PREVIEW = true;
+export const PREVIEW = false;
 
 export const site = {
   name: 'Manning Curtis Bradshaw & Bednar PLLC',
