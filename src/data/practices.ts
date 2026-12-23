@@ -156,7 +156,7 @@ export const practices: Practice[] = [
     title: 'Real Estate & Construction',
     metaTitle: 'Real Estate & Construction Attorneys | Salt Lake City, Utah | MCBB',
     metaDescription: 'Construction, lien, bond, title, lease, and land-use disputes in Salt Lake City, Park City, and across Utah, for owners, builders, contractors, and lenders.',
-    summary: 'Construction, lien, bond, title, lease, and land-use disputes for owners, developers, builders, contractors, and lenders.',
+    summary: 'Construction, lien, bond, title, lease, and land-use disputes for owners, developers, builders, contractors, and lenders in Salt Lake City, Park City, and across Utah.',
     email: 'realestateandconstruction@mc2b.com',
     contact: 'To speak with a lawyer in this practice, contact Trevor Lee at tlee@mc2b.com or call 801.363.5678.',
     match: /construction|real estate/i,
