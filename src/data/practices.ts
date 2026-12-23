@@ -91,7 +91,7 @@ export const practices: Practice[] = [
       { heading: 'Handbooks, company policies, and compliance', body: ['MCBB works with employers of all sizes in drafting, implementing, reviewing and improving company policies, manuals, and handbooks. We also assist companies in conducting compliance audits to ensure that company policies meet the latest federal and state employment laws and regulations. Our services range from review of particular policies to creation of a comprehensive policy handbook or system that is tailored to the unique needs of your company and employees.'] },
       { heading: 'HR and management training', body: ['MCBB provides employment law counseling, training and consultation to some of the Intermountain region’s most noteworthy employers. Our firm has an extensive library of seminar training materials focused on delivering practical information to HR managers, in-house legal counsel and supervisors in dealing with employment-related issues. Training topics cover virtually every area of the employer/employee relationship and are practically designed to help HR personnel and in-house counsel understand the law and manage the most difficult and heavily-regulated areas of employment law. MCBB’s attorneys keep abreast of the latest developments in labor and employment law, and they are regularly called upon to present to HR managers and other attorneys on these legal developments.'] },
       { heading: 'Executive agreements and matters', body: ['MCBB advises companies, officers and directors in a wide range of executive matters, including employment agreements, compensation and benefits agreements, and termination agreements. We have experience in drafting, reviewing, negotiating and litigating all types of agreements with company executives.'] },
-      { heading: 'Employee benefits and ERISA', body: ['MCBB assists employers in connection with employee-benefit compliance matters such as the FMLA, COBRA and [ERISA](/practices/erisa-litigation/). MCBB has an outstanding litigation record in defending employers in disputes related to such matters.'] },
+      { heading: 'Employee benefits and ERISA', body: ['MCBB assists employers in connection with employee-benefit compliance matters such as the FMLA, COBRA and ERISA. MCBB has an outstanding litigation record in defending employers in disputes related to such matters.'] },
       {
         heading: 'Consulting and counseling on all areas of federal and state employment law',
         body: ['In addition to the areas described above, MCBB’s labor and employment expertise and capabilities include:'],
@@ -105,56 +105,6 @@ export const practices: Practice[] = [
         ],
       },
       { heading: 'Non-traditional fee arrangements', body: ['MCBB clients may benefit from our flat-fee consultation arrangements, which allow unlimited access for consultations with MCBB attorneys regarding employment law issues for a reasonable fixed annual fee. This eliminates time-based billing.'] },
-    ],
-  },
-  {
-    slug: 'erisa-litigation',
-    oldPaths: ['/erisa-litigation'],
-    title: 'ERISA Litigation',
-    metaTitle: 'Utah ERISA Defense Attorneys | Benefit Denial Litigation | MCBB',
-    metaDescription: 'MCBB defends plans, administrators, and insurers in District of Utah ERISA benefit denial suits, including residential treatment and Parity Act claims.',
-    summary: 'Defending plans, administrators, insurers, and fiduciaries in ERISA benefit denial suits in the District of Utah.',
-    contact: 'To speak with a lawyer in this practice, contact Matt Church at mchurch@mc2b.com or call 801.303.0045.',
-    match: /erisa/i,
-    intro: [
-      'The United States District Court for the District of Utah hears a large share of the nation’s ERISA litigation over denied residential treatment and behavioral health benefits. The reason is geographic. Utah has one of the largest concentrations of residential treatment centers, wilderness therapy programs, and adolescent behavioral health facilities in the country. Claims over treatment at those facilities are often filed here, wherever the plan, the employer, or the participant is located.',
-      'MCBB defends the plan side of those cases. We represent plan sponsors, plan administrators, third-party administrators, insurers, and fiduciaries in benefit denial actions under 29 U.S.C. § 1132(a)(1)(B) and in related fiduciary and parity claims.',
-    ],
-    sections: [
-      {
-        heading: 'Medical necessity and the administrative record',
-        body: [
-          'Most benefit cases are decided on the administrative record. We defend medical necessity determinations and plan-defined level-of-care criteria, and we litigate the scope of the record and the standard of review, including discretionary clauses and the state statutes that void them. We also address the effect of external and independent medical review on later plan decisions.',
-        ],
-      },
-      {
-        heading: 'What a denial letter has to say',
-        body: [
-          'Tenth Circuit law puts the denial letter at the center of these cases. In *D.K. v. United Behavioral Health*, 67 F.4th 1224 (10th Cir. 2023), the court held that an administrator need not defer to a treating provider’s opinion but must address it, and that the explanation has to appear in the denial letters themselves. In *E.W. v. Health Net Life Insurance Co.*, 86 F.4th 1265 (10th Cir. 2023), the court distinguished *D.K.* and upheld a denial where the letters identified the criteria the administrator applied and explained that the patient did not meet them. We defend denials under both decisions.',
-        ],
-      },
-      {
-        heading: 'Parity Act claims',
-        body: [
-          'Many complaints pair a benefits claim with a claim under the Mental Health Parity and Addiction Equity Act. In *E.W.*, the Tenth Circuit applied a four-part test for pleading one. The plaintiff must plausibly allege that the plan is subject to the Act, identify a specific limit on mental health or substance use benefits, identify comparable medical or surgical care the plan covers, and plausibly allege a disparity between the two. We defend these claims at the pleading stage, in discovery, and on summary judgment.',
-        ],
-      },
-      {
-        heading: 'Other issues in these cases',
-        list: [
-          'Fiduciary status and delegation among sponsors, insurers, and administrators',
-          'Exhaustion of plan and state regulatory remedies',
-          'Successive plan years and the allocation of exposure among co-defendants',
-          'Preemption, standing, and proper-party challenges',
-        ],
-      },
-      {
-        heading: 'Lead counsel or Utah counsel',
-        body: [
-          'Most of these cases involve a plan or employer outside Utah, and often national benefits counsel who handle the client’s ERISA work elsewhere. We work in both roles: as lead defense counsel, and as [Utah trial and local counsel](/practices/utah-local-counsel/) supporting an out-of-state firm. We know the District of Utah, the judges who hear these cases, and the plaintiffs’ lawyers who file them.',
-          'To talk about an ERISA matter, contact Matt Church at [mchurch@mc2b.com](mailto:mchurch@mc2b.com) or 801.303.0045.',
-        ],
-      },
     ],
   },
   {
@@ -200,7 +150,6 @@ export const practices: Practice[] = [
         ],
         after: [
           'We have obtained coverage for bodily injury, property damage, director and professional errors, environmental liability, and [construction defect](/practices/real-estate-construction/#construction-defects) claims.',
-          'Employer health and disability plans usually follow different rules under federal law, and in those cases we defend the plan side. See [ERISA Litigation](/practices/erisa-litigation/).',
         ],
       },
       {

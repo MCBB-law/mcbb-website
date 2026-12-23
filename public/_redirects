@@ -14,8 +14,9 @@
 /business-litigation-2      /practices/business-litigation/        301
 /nonprofit-organizations    /practices/                            301
 /home-brine                 /                                      301
-# If the ERISA page is dropped, point this back to /people/matthew-church/
-/erisa-litigation           /practices/erisa-litigation/           301
+# ERISA is on Matt Church's bio, not its own page (Trevor, Dec. 22, 2026)
+/erisa-litigation           /people/matthew-church/                301
+/practices/erisa-litigation/   /people/matthew-church/             301
 # Old news posts
 /news/mcbb-newsletter-3rd-quarter-2022   /news/                    301
 /news/mcbb-newsletter-2nd-quarter-2022   /news/                    301

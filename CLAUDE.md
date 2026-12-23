@@ -26,8 +26,8 @@ Astro (static site). No database; all content is in files.
 | A lawyer's bio | `src/content/people/<slug>.md` (one Markdown file per lawyer; front matter holds name, title, phone, email, photo, practice areas) |
 | Headshots | `public/people/<slug>.jpg` |
 | Selected cases on a bio (with opinion and brief PDFs) | `cases` in the bio's front matter; PDFs go in `public/cases/` |
-| Practice pages (all 10) | `src/data/practices.ts` |
-| Bio practice tags outside the ten practices | allowed; they show as plain text (see “Bio practice tags” in `CONTENT-NOTES.md`) |
+| Practice pages (all 9) | `src/data/practices.ts` |
+| Bio practice tags outside the nine practices | allowed; they show as plain text (see “Bio practice tags” in `CONTENT-NOTES.md`) |
 | Which lawyers appear on a practice page | the `match` pattern for that practice in `src/data/practices.ts`, compared with each bio's `practiceAreas` |
 | News items | `src/data/news.ts` (newest first; each item gets its own page at `/news/<slug>/`) |
 | Picture shown when a page is shared | `public/images/share.jpg` |
@@ -53,7 +53,7 @@ Lawyers are listed together (partners and associates), alphabetical by last name
 
 - Black and white only. No color accents.
 - Headlines: Jost, uppercase. Body text: Inter.
-- Main pages (Home, Practices, About, People, Careers, Contact, News) open with a full-width **landscape** photo (Practices changed from a split architecture header on Nov. 12, 2026). The architecture photos appear on the home-page practice tiles and the Practices list. The 10 practice pages themselves have no photo: a dark header with the practice name in large type, the summary, and small headshots of the lawyers in that practice. Intellectual Property uses a public-domain 1922 patent drawing (U.S. Patent No. 1,424,428).
+- Main pages (Home, Practices, About, People, Careers, Contact, News) open with a full-width **landscape** photo (Practices changed from a split architecture header on Nov. 12, 2026). The architecture photos appear on the home-page practice tiles and the Practices list. The 9 practice pages themselves have no photo: a dark header with the practice name in large type, the summary, and small headshots of the lawyers in that practice. Intellectual Property uses a public-domain 1922 patent drawing (U.S. Patent No. 1,424,428).
 - Photos are black-and-white JPGs, about 2400 px wide for banners and 1200 × 1500 for practice pages. Full-size originals are kept on Trevor's Mac, not in the repository. Photos come from the firm's Unsplash+ subscription.
 - Square buttons with an arrow, thin 1-pixel lines between grid items, gentle fade-in on scroll (turned off for visitors who prefer reduced motion).
 - Headshots display in grayscale and turn to color on hover, except the large photo on each bio page, which is in full color (Dec. 17, 2026).
