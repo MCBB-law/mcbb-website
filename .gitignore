@@ -29,3 +29,4 @@ Claude outputs/
 **/.impeccable/live/deferred-svelte-component-accepts.json
 **/.impeccable/live/*.png
 # impeccable-ignore-end
+public/sized/

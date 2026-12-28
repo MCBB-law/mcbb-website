@@ -173,4 +173,8 @@ p { margin: 0 0 1.1em; text-wrap: pretty; }
   .js .reveal, .js .reveal-stagger > * { opacity: 1; transform: none; transition: none; }
 }
 
+/* Skip link: hidden until a keyboard user reaches it. */
+.skip-link { position: absolute; left: 16px; top: -100px; z-index: 30; padding: 12px 20px; background: var(--ink); color: var(--white); font-weight: 600; }
+.skip-link:focus { top: 16px; color: var(--white); }
+
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

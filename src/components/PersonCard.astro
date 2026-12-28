@@ -1,4 +1,5 @@
 ---
+import { srcset } from '../data/image-widths.mjs';
 import { initials, type Person } from '../data/people';
 import { toneStyle } from '../data/photo-tone';
 interface Props { person: Person }
@@ -10,7 +11,7 @@ const label = d.founder ? (d.emeritus ? 'Founding Partner, Emeritus' : 'Founding
 <Tag class="person" href={d.noBio ? undefined : `/people/${person.id}/`}>
   <div class:list={['photo', { zoomout: d.photoZoomOut }]}>
     {(d.cardPhoto ?? d.photo)
-      ? <img src={d.cardPhoto ?? d.photo} style={toneStyle(d.cardPhoto ?? d.photo)} alt={`Portrait of ${d.name}`} loading="lazy" width="400" height="500" />
+      ? <img src={d.cardPhoto ?? d.photo} srcset={srcset(d.cardPhoto ?? d.photo)} sizes="(max-width: 520px) 45vw, 220px" style={toneStyle(d.cardPhoto ?? d.photo)} alt={`Portrait of ${d.name}`} loading="lazy" width="400" height="500" />
       : <span aria-hidden="true">{initials(d.name)}</span>}
   </div>
   <p class="name">{d.name}</p>

@@ -30,6 +30,14 @@ const isActive = (href: string) => path.startsWith(href);
   </div>
 </header>
 
+<script>
+  // Escape closes the phone menu and puts the keyboard back on the menu button.
+  const menu = document.querySelector<HTMLDetailsElement>('.nav-mobile');
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menu?.open) { menu.open = false; menu.querySelector('summary')?.focus(); }
+  });
+</script>
+
 <style>
   .site-header {
     background: var(--white);

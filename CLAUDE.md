@@ -36,6 +36,7 @@ Astro (static site). No database; all content is in files.
 | Address, phone, email, menu | `src/data/site.ts` |
 | Page photos | `public/images/`; which photo goes on which page is in `src/data/images.ts` |
 | Colors, fonts, buttons, spacing | `src/styles/global.css` |
+| Smaller photo copies (made automatically at each build; add photos as usual) | `scripts/image-sizes.mjs`, `src/data/image-widths.mjs` |
 | Page header with photo | `src/components/PageHero.astro` |
 | Old URL → new URL redirects | `public/_redirects` |
 | Open questions, typo fixes, photo credits | `CONTENT-NOTES.md` |
@@ -57,6 +58,7 @@ Lawyers are listed together (partners and associates), alphabetical by last name
 - Photos are black-and-white JPGs, about 2400 px wide for banners and 1200 × 1500 for practice pages. Full-size originals are kept on Trevor's Mac, not in the repository. Photos come from the firm's Unsplash+ subscription.
 - Square buttons with an arrow, thin 1-pixel lines between grid items, gentle fade-in on scroll (turned off for visitors who prefer reduced motion).
 - Headshots display in grayscale and turn to color on hover, except the large photo on each bio page, which is in full color (Dec. 17, 2026).
+- Home page order: lawyers, then the numbers band, then practices (Trevor, Dec. 28, 2026).
 - Inspired by mbllaw.com, but nothing is copied from it.
 
 ## Impeccable (design review skill)
@@ -83,7 +85,7 @@ Impeccable is installed in `.claude/skills/impeccable/` (copied from github.com/
 
 ## Firm facts used on the site
 
-- Manning Curtis Bradshaw & Bednar PLLC, founded May 1997.
+- Manning Curtis Bradshaw & Bednar PLLC, founded May 1997. The site says 30 years; Trevor approved that wording on Dec. 28, 2026.
 - 201 South Main Street, Suite 750, Salt Lake City, UT 84111 (the firm recently moved here).
 - Tel 801.363.5678 · Fax 801.364.5678 · info@mc2b.com
 - 18 lawyers: 10 partners (Bednar, Bradshaw, Brown, Church, Derum, Gilmore, Lee, Longson, Manning, Vogel; Manning, Bradshaw, and Bednar are founding partners) and 8 associates (Bindrup, Espinosa, Ferrin, Jacobsen, Kelly, Kordsiemon, Michalik, Sabin).

@@ -1,4 +1,5 @@
 ---
+import { srcset } from '../../data/image-widths.mjs';
 import Base from '../../layouts/Base.astro';
 import { toneStyle } from '../../data/photo-tone';
 import PersonCard from '../../components/PersonCard.astro';
@@ -70,7 +71,7 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
             <ul class="who">
               {contacts.map((c) => (
                 <li>
-                  <span class="av">{c.photo ? <img src={c.photo} style={toneStyle(c.photo)} alt="" loading="lazy" /> : initials(c.name)}</span>
+                  <span class="av">{c.photo ? <img src={c.photo} srcset={srcset(c.photo)} sizes="44px" style={toneStyle(c.photo)} alt="" loading="lazy" /> : initials(c.name)}</span>
                   <span class="wn">
                     {c.href ? <a class="nm" href={c.href}>{c.name}</a> : <span class="nm">{c.name}</span>}
                     <a class="em" href={`mailto:${c.email}`}>{c.email}</a>
@@ -164,7 +165,7 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
             <ul class="who">
               {contacts.map((c) => (
                 <li>
-                  <span class="av">{c.photo ? <img src={c.photo} style={toneStyle(c.photo)} alt="" loading="lazy" /> : initials(c.name)}</span>
+                  <span class="av">{c.photo ? <img src={c.photo} srcset={srcset(c.photo)} sizes="44px" style={toneStyle(c.photo)} alt="" loading="lazy" /> : initials(c.name)}</span>
                   <span class="wn">
                     {c.href ? <a class="nm" href={c.href}>{c.name}</a> : <span class="nm">{c.name}</span>}
                     <a class="em" href={`mailto:${c.email}`}>{c.email}</a>
@@ -241,9 +242,10 @@ const sectionLinks = practice.sections.filter((x) => x.heading).map((x) => ({ te
   .figure { margin: 2.4em 0; border: 1px solid var(--line); background: #fff; padding: clamp(16px, 3vw, 32px); }
   .figure img { width: 100%; max-width: 520px; margin: 0 auto; }
   .figure figcaption { margin-top: 14px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); text-align: center; }
-  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: clamp(32px, 5vw, 72px); align-items: start; }
+  .layout { display: grid; grid-template-columns: minmax(0, 38rem) 340px; justify-content: space-between; gap: clamp(32px, 5vw, 72px); align-items: start; }
   .prose > p:first-of-type:not(.draft-note), .prose > .draft-note + p { font-size: 1.2rem; line-height: 1.6; color: var(--ink); }
   .prose :global(h2) { padding-top: 1.2em; border-top: 1px solid var(--line); }
+  .prose :global(p), .prose :global(li), .prose :global(dd) { font-size: 1.1rem; }
   .cols li { list-style: none; position: relative; padding-left: 20px; }
   .cols li::before { content: ''; position: absolute; left: 0; top: .8em; width: 10px; height: 1px; background: var(--clay); }
   .cols { padding-left: 0 !important; }
