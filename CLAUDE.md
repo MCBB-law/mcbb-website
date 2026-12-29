@@ -63,9 +63,10 @@ Lawyers are listed together (partners and associates), alphabetical by last name
 
 ## Impeccable (design review skill)
 
-Impeccable is installed in `.claude/skills/impeccable/` (copied from github.com/pbakaus/impeccable). Usage reporting is off in `.impeccable/config.json`, and its automatic hook is not installed.
+Impeccable is installed in `.claude/skills/impeccable/` (copied from github.com/pbakaus/impeccable). Usage reporting is off in `.impeccable/config.json`. Its automatic design checks (hooks) are on, in `.claude/settings.json` (Dec. 28, 2026).
 
 - Use it only when Trevor asks for a design review or a design fix. Work on one page at a time.
+- The automatic checks run on every design edit. Treat what they flag as notes: fix problems in the edit you were asked to make, and tell Trevor about anything else instead of changing it.
 - Keep the look described above. Leave the small labels above headings and the home page headline as they are, even if Impeccable flags them.
 - Don't use `bolder`, `overdrive`, `delight`, or `colorize` unless Trevor asks. Don't use `clarify` on bios or practice pages.
 - This repository is public, so put nothing confidential in `PRODUCT.md`, `DESIGN.md`, or `.impeccable/`.
