@@ -5,7 +5,7 @@ title: Partner
 phone: 801-303-0045
 email: mchurch@mc2b.com
 photo: /people/matthew-church.jpg
-practiceAreas: [ERISA Litigation, Insurance Coverage, Constitutional & Municipal Litigation, Business Litigation, Utah Local Counsel]
+practiceAreas: [ERISA Litigation, Insurance Coverage, Constitutional & Municipal Litigation, Business Litigation, Appellate, Utah Local Counsel]
 oldPath: /matthew-church
 metaTitle: "Matt Church | Utah Trial Attorney | ERISA & Local Counsel"
 metaDescription: "Matt Church, Salt Lake City trial lawyer at MCBB: ERISA defense, Utah local counsel for out-of-state firms, commercial and municipal litigation."

@@ -210,14 +210,14 @@ export const practices: Practice[] = [
       {
         heading: 'Construction liens',
         body: [
-          'A Utah construction lien can be lost by missing one date. A claimant generally must file a preliminary notice with the State Construction Registry within 20 days after starting work. (A late notice protects only later work.) A notice of construction lien must generally be recorded within 180 days after final completion of the original contract, or within 90 days after a notice of completion is filed, if that is earlier. A lawsuit to enforce the lien must generally be filed within 180 days after the lien notice. If it isn’t, the lien is void.',
+          'A Utah construction lien can be lost by missing one date. A claimant generally must file a preliminary notice with the State Construction Registry within 20 days after starting work. (A late notice covers only work done five or more days after it is filed, and none if it comes more than 10 days after a notice of completion.) A notice of construction lien must generally be recorded within 180 days after final completion of the original contract, or within 90 days after a notice of completion is filed, if that is earlier. A lawsuit to enforce the lien must generally be filed within 180 days after the lien notice. If it isn’t, the lien is void.',
           'We file and enforce liens for contractors and suppliers, and we challenge defective or overstated liens for owners and lenders.',
         ],
       },
       {
         heading: 'Bond claims',
         body: [
-          'Construction liens are not available on government projects. A subcontractor or supplier who hasn’t been paid usually looks to the payment bond instead, and a suit on a public payment bond must generally be filed within one year after the claimant last furnished labor or materials. We handle payment and performance bond claims on public and private projects.',
+          'Construction liens are not available on government projects. A subcontractor or supplier who hasn’t been paid usually looks to the payment bond instead, and a suit on a public payment bond must generally be filed within one year after the claimant last furnished labor or materials. The claimant generally must file a preliminary notice with the State Construction Registry first. Without one, the bond claim is barred. We handle payment and performance bond claims on public and private projects.',
         ],
       },
       {

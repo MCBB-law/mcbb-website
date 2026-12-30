@@ -9,7 +9,7 @@ import { getPeople } from '../data/people';
 const SHOW_OUTSIDE = false;
 const outside = (await getPeople()).flatMap((p) => (p.data.outsidePhotos ?? []).map((src) => ({ src, name: p.data.name })));
 ---
-<Base title="Careers" description="Work at MCBB: early responsibility, real trial experience, and a firm with few rules and high expectations.">
+<Base title="Careers" metaTitle="Careers at MCBB | Salt Lake City Litigation Firm" description="Work at MCBB: early responsibility, real trial experience, and a firm with few rules and high expectations.">
   <PageHero
     eyebrow="Careers"
     title="Few rules. No bureaucracy. High expectations."
