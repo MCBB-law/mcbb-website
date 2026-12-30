@@ -25,6 +25,9 @@ export const site = {
   // Google Analytics ID, the same one mc2b.com uses on Squarespace, so visitor history carries over.
   // It loads only when PREVIEW is false.
   analyticsId: 'G-TP5DXJK24J',
+  // Google Tag Manager container, added Dec. 30, 2026. It feeds a second Google Analytics
+  // property (G-YD0MKH3R2R). It is separate from analyticsId above, so each property counts a visit once.
+  tagManagerId: 'GTM-KRBQD8HG',
   previewUrl: 'https://mcbb-preview.netlify.app',
   mapUrl:
     'https://www.google.com/maps/search/?api=1&query=201+South+Main+Street+Suite+750+Salt+Lake+City+UT+84111',

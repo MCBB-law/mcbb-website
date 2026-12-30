@@ -69,6 +69,7 @@ const orgSchema = {
           window.gtag('js', new Date());
           window.gtag('config', id);
         </script>
+        {site.tagManagerId && <script is:inline async src={`https://www.googletagmanager.com/gtm.js?id=${site.tagManagerId}`}></script>}
       </>
     )}
     <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
