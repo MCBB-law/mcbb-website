@@ -13,15 +13,16 @@ interface Props {
   variant?: 'banner' | 'split';
   position?: string; // CSS object-position for the photo
   fit?: 'cover' | 'contain';
+  phoneShade?: boolean; // darker, even shade on small screens, for photos that are bright on the right
 }
 // Each sentence of the title starts on its own line.
 const lines = (Astro.props.title as string).split(/(?<=\.)\s+/);
-const { eyebrow, eyebrowHref, title, lede, image, alt = '', variant = 'banner', position = 'center', fit = 'cover' } = Astro.props;
+const { eyebrow, eyebrowHref, title, lede, image, alt = '', variant = 'banner', position = 'center', fit = 'cover', phoneShade = false } = Astro.props;
 ---
 {variant === 'banner' ? (
   <section class="hero-banner">
     <img src={image} srcset={srcset(image)} sizes="100vw" alt={alt} class="bg" style={`object-position:${position}`} fetchpriority="high" />
-    <div class="shade" aria-hidden="true"></div>
+    <div class:list={['shade', { 'phone-shade': phoneShade }]} aria-hidden="true"></div>
     <div class="wrap inner reveal">
       {eyebrow && <p class="eyebrow">{eyebrowHref ? <a href={eyebrowHref}>{eyebrow}</a> : eyebrow}</p>}
       <h1>{lines.map((l) => <span class="ln">{l}</span>)}</h1>
@@ -64,6 +65,12 @@ const { eyebrow, eyebrowHref, title, lede, image, alt = '', variant = 'banner', 
   .shade { position: absolute; inset: 0; background:
     linear-gradient(90deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.42) 45%, rgba(0,0,0,0) 85%),
     linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(0,0,0,.55) 100%); }
+  /* On small screens the headline runs the full width, so the shade has to as well. */
+  @media (max-width: 860px) {
+    .phone-shade { background:
+      linear-gradient(90deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.52) 100%),
+      linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(0,0,0,.55) 100%); }
+  }
   .inner { position: relative; width: 100%; padding-top: 96px; padding-bottom: clamp(40px, 6vw, 72px); }
   .hero-banner h1 { color: #fff; max-width: 22ch; }
   .hero-banner .eyebrow { color: #fff; }
