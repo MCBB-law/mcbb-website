@@ -115,7 +115,7 @@ export const practices: Practice[] = [
     metaDescription: 'MCBB represents Utah policyholders, not insurers, in denied claims, defense-cost disputes, late-notice fights, and insurance bad faith cases.',
     summary: 'Representing policyholders, not insurers, to recover the defense and indemnity their policies promise.',
     email: 'insurancecoverage@mc2b.com',
-    contact: 'To speak with a lawyer in this practice, contact Alan Bradshaw at abradshaw@mc2b.com or call 801.363.5678.',
+    contact: 'To speak with a lawyer in this practice, contact Alan Bradshaw at abradshaw@mc2b.com or Matt Church at mchurch@mc2b.com, or call 801.363.5678.',
     match: /insurance coverage/i,
     intro: [
       'MCBB represents policyholders. Many firms that handle insurance coverage work for insurance companies. In coverage disputes, we work for the insureds: large corporations, small businesses, and individuals. We have turned flat denials into substantial recoveries, and we have helped clients obtain tens of millions of dollars in defense costs from insurers that were reluctant to pay them.',
